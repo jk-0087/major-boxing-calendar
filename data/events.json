@@ -2167,7 +2167,7 @@
   },
   {
     "uid": "mbc-2026-12-11-fury-joshua@jk-0087.github.io",
-    "sequence": 1,
+    "sequence": 2,
     "status": "Official",
     "title": "Tyson Fury vs Anthony Joshua",
     "fighters": {
@@ -2175,11 +2175,11 @@
       "blue": "Anthony Joshua"
     },
     "main_card_start": {
-      "value": "2026-12-11T19:00:00+00:00",
-      "confidence": "estimated"
+      "value": "2026-12-11T23:00:00+00:00",
+      "confidence": "confirmed"
     },
     "end": {
-      "value": "2026-12-12T00:00:00+00:00",
+      "value": "2026-12-12T04:00:00+00:00",
       "confidence": "estimated"
     },
     "ring_walk": {
@@ -2204,18 +2204,20 @@
     },
     "main_card": [
       "Tyson Fury vs Anthony Joshua",
-      "Undercard TBA"
+      "Deontay Wilder vs Martin Bakole",
+      "Moses Jolly vs Igor Adiel Macedo",
+      "Da'Mazion Vanhouter vs Michael Essomba"
     ],
     "sources": [
       {
         "url": "https://www.matchroomboxing.com/events/fury-vs-joshua/",
         "publisher": "Matchroom",
-        "checked_at": "2026-10-01T16:28:34+10:00"
+        "checked_at": "2026-12-08T22:51:18+11:00"
       },
       {
         "url": "https://www.netflix.com/tudum/features/tyson-fury-anthony-joshua-live-on-netflix",
         "publisher": "Netflix",
-        "checked_at": "2026-10-01T16:28:34+10:00"
+        "checked_at": "2026-12-08T22:51:18+11:00"
       }
     ],
     "history": [
@@ -2226,6 +2228,13 @@
           "Approved from Matchroom staging with venue and broadcaster confirmed by Netflix",
           "Main-card start estimated pending official broadcast time"
         ]
+      },
+      {
+        "date": "2026-12-08",
+        "changes": [
+          "Confirmed Netflix main-card broadcast at 23:00 GMT, distinct from 20:00 GMT prelims; updated main-card bouts; finish remains a five-hour estimate"
+        ],
+        "version": 2
       }
     ]
   },
@@ -2448,7 +2457,7 @@
   },
   {
     "uid": "mbc-2026-12-12-bivol-smith@jk-0087.github.io",
-    "sequence": 1,
+    "sequence": 2,
     "status": "Official",
     "title": "Dmitry Bivol vs Callum Smith",
     "fighters": {
@@ -2474,28 +2483,45 @@
       "timezone": "Asia/Yekaterinburg"
     },
     "promotion": [
-      "Matchroom Boxing"
+      "Matchroom Boxing",
+      "RCC Boxing Promotions"
     ],
     "titles": [
-      "Unified light heavyweight world championship"
+      "WBA, IBF, WBO and The Ring light heavyweight world championship",
+      "WBA regular light heavyweight world title: Albert Ramirez vs Sharabutdin Ataev"
     ],
     "broadcast": {
-      "australia": "TBA (DAZN reported; Australian availability unconfirmed)"
+      "australia": "DAZN"
     },
     "main_card": [
       "Dmitry Bivol vs Callum Smith",
-      "Undercard TBA"
+      "Albert Ramirez vs Sharabutdin Ataev",
+      "Bakhram Murtazaliev vs Johan Gonzalez",
+      "Vadim Tukov vs Lucas Bastida",
+      "Denis Savitskiy vs Keyvan Safari",
+      "Ruslan Nikitin vs Magomed Tinovasov",
+      "Almaz Orozbekov vs Mikhail Tarkhanov"
     ],
     "sources": [
       {
         "url": "https://www.matchroomboxing.com/events/bivol-vs-smith/",
         "publisher": "Matchroom",
-        "checked_at": "2026-10-16T11:37:27+11:00"
+        "checked_at": "2026-12-08T22:51:18+11:00"
       },
       {
         "url": "https://www.matchroomboxing.com/events/",
         "publisher": "Matchroom",
         "checked_at": "2026-10-16T11:37:27+11:00"
+      },
+      {
+        "url": "https://t.me/s/rcc_sport/12799",
+        "publisher": "RCC Boxing Promotions",
+        "checked_at": "2026-12-08T22:51:18+11:00"
+      },
+      {
+        "url": "https://allboxing.ru/events/2026-12-12-000000/dmitriy-bivol-kallum-smit",
+        "publisher": "AllBoxing (RCC full-card announcement)",
+        "checked_at": "2026-12-08T22:51:18+11:00"
       }
     ],
     "history": [
@@ -2506,6 +2532,13 @@
           "Approved from Matchroom staging with unified world title and venue confirmed",
           "Main-card start estimated pending official broadcast time"
         ]
+      },
+      {
+        "date": "2026-12-08",
+        "changes": [
+          "Verified RCC co-promotion, global DAZN distribution, championship belts and seven announced bouts; international main-card start remains estimated rather than adopting a Russia-only TV or full-show time"
+        ],
+        "version": 2
       }
     ]
   },
@@ -2719,11 +2752,11 @@
       "blue": "Janibek Alimkhanuly"
     },
     "main_card_start": {
-      "value": "2027-01-23T18:00:00+01:00",
+      "value": "2027-01-23T19:00:00+01:00",
       "confidence": "estimated"
     },
     "end": {
-      "value": "2027-01-23T23:00:00+01:00",
+      "value": "2027-01-24T00:00:00+01:00",
       "confidence": "estimated"
     },
     "ring_walk": {
@@ -2745,13 +2778,21 @@
       "Vacant WBO super middleweight world championship"
     ],
     "broadcast": {
-      "australia": "TBA (DAZN reported; Australian availability unconfirmed)"
+      "australia": "DAZN"
     },
     "main_card": [
       "Jacob Bank vs Janibek Alimkhanuly",
-      "Undercard TBA"
+      "Morten Givskov vs Opponent TBA",
+      "Thorbjørn Boudigaard vs Opponent TBA",
+      "Ahmad El Ahmad vs Opponent TBA",
+      "Dao Atthapon vs Opponent TBA"
     ],
     "sources": [
+      {
+        "url": "https://shop.primetimeboxing.dk/arrangementer/vol11_thetakeover",
+        "publisher": "Primetime Boxing",
+        "checked_at": "2026-12-08T22:51:18+11:00"
+      },
       {
         "url": "https://www.ringmagazine.com/events/7BgYBO0plKaCQLdBG8vJ6t",
         "publisher": "The Ring",
@@ -2774,7 +2815,7 @@
       }
     ],
     "uid": "mbc-2027-01-23-jacob-bank-vs-janibek-alimkhanuly@jk-0087.github.io",
-    "sequence": 1,
+    "sequence": 2,
     "history": [
       {
         "date": "2026-10-25",
@@ -2782,6 +2823,13 @@
           "Manually approved Ring-staged world title card with date and venue corroborated; 18:00 CET start is provisional from the aggregate listing, not a confirmed main-card broadcast time; Australian availability pending"
         ],
         "version": 1
+      },
+      {
+        "date": "2026-12-08",
+        "changes": [
+          "Promoter confirms global DAZN coverage and supporting fighters; provisional main-card estimate aligned to 19:00 CET show start (not 18:30 doors), broadcast start and finish remain estimated"
+        ],
+        "version": 2
       }
     ]
   },
@@ -2793,11 +2841,11 @@
       "blue": "Tim Tszyu"
     },
     "main_card_start": {
-      "value": "2026-12-13T09:30:00+10:00",
+      "value": "2026-12-13T12:00:00+10:00",
       "confidence": "confirmed"
     },
     "end": {
-      "value": "2026-12-13T14:30:00+10:00",
+      "value": "2026-12-13T17:00:00+10:00",
       "confidence": "estimated"
     },
     "ring_walk": {
@@ -2824,13 +2872,14 @@
     "main_card": [
       "Erislandy Lara vs Tim Tszyu",
       "Jermell Charlo vs Brock Jarvis",
-      "Elnur Samedov vs Liam Wilson"
+      "Elnur Samedov vs Liam Wilson",
+      "Kirra Ruston vs Sanderson Diaz"
     ],
     "sources": [
       {
         "url": "https://nolimitboxing.com.au/events/tim-tszyu-vs-erislandy-lara",
         "publisher": "No Limit Boxing",
-        "checked_at": "2026-11-04T21:11:58+11:00"
+        "checked_at": "2026-12-08T22:51:18+11:00"
       },
       {
         "url": "https://www.premierboxingchampions.com/events/682551",
@@ -2844,7 +2893,7 @@
       }
     ],
     "uid": "mbc-2026-12-13-erislandy-lara-vs-tim-tszyu@jk-0087.github.io",
-    "sequence": 1,
+    "sequence": 2,
     "history": [
       {
         "date": "2026-11-04",
@@ -2852,11 +2901,18 @@
           "Approved using No Limit's 9:30 am AEST Australian main-card broadcast, not the PBC US listing or stadium opening time"
         ],
         "version": 1
+      },
+      {
+        "date": "2026-12-08",
+        "changes": [
+          "Updated to No Limit's confirmed noon AEST Australian main-card broadcast, not 09:30 gates or 10:00 prelims; added Ruston vs Diaz; finish estimated"
+        ],
+        "version": 2
       }
     ]
   },
   {
-    "status": "Reported; official announcement pending",
+    "status": "Official",
     "title": "Devin Haney vs Liam Paro",
     "fighters": {
       "red": "Devin Haney",
@@ -2864,7 +2920,7 @@
     },
     "main_card_start": {
       "value": "2026-12-19T17:00:00-08:00",
-      "confidence": "estimated"
+      "confidence": "confirmed"
     },
     "end": {
       "value": "2026-12-19T22:00:00-08:00",
@@ -2875,25 +2931,36 @@
       "confidence": "tba"
     },
     "venue": {
-      "name": "Chase Center (reported)",
+      "name": "Chase Center",
       "city": "San Francisco, California",
       "country": "USA",
       "timezone": "America/Los_Angeles"
     },
     "promotion": [
-      "TBA"
+      "Top Rank",
+      "Devin Haney Promotions",
+      "No Limit Boxing",
+      "TGB Promotions"
     ],
     "titles": [
-      "Reported WBO and IBF welterweight world title unification"
+      "WBO and IBF welterweight world title unification",
+      "WBC interim middleweight world title: Jesus Ramos vs Francis Hogan"
     ],
     "broadcast": {
-      "australia": "TBA"
+      "australia": "DAZN PPV (Australian availability unconfirmed)"
     },
     "main_card": [
       "Devin Haney vs Liam Paro",
-      "Undercard TBA"
+      "Brian Norman Jr vs Abel Ramos",
+      "Tiger Johnson vs Julio Luna",
+      "Jesus Ramos vs Francis Hogan"
     ],
     "sources": [
+      {
+        "url": "https://toprank.com/events/haney-vs-paro",
+        "publisher": "Top Rank",
+        "checked_at": "2026-12-08T22:51:18+11:00"
+      },
       {
         "url": "https://www.ringmagazine.com/events/4ZotPZfi94SjMQW7xcVTvM",
         "publisher": "The Ring",
@@ -2905,13 +2972,18 @@
         "checked_at": "2026-11-04T21:11:58+11:00"
       },
       {
-        "url": "https://toprank.com/events/haney-vs-paro",
+        "url": "https://toprank.com/news/tiger-johnson-julio-luna-welterweight-battle-and-jesus-ramos-francis-hogan-interim-world-title-clash-added-to-haney-paro-dazn-pay-per-view-broadcast",
         "publisher": "Top Rank",
-        "checked_at": "2026-11-06T17:49:40+11:00"
+        "checked_at": "2026-12-08T22:51:18+11:00"
+      },
+      {
+        "url": "https://toprank.com/news/devin-haney-liam-paro-welterweight-unification-battle-confirmed-for-dec-19-at-chase-center-in-san-francisco",
+        "publisher": "Top Rank",
+        "checked_at": "2026-12-08T22:51:18+11:00"
       }
     ],
     "uid": "mbc-2026-12-19-devin-haney-vs-liam-paro@jk-0087.github.io",
-    "sequence": 2,
+    "sequence": 3,
     "history": [
       {
         "date": "2026-11-04",
@@ -2926,6 +2998,13 @@
         "changes": [
           "Added Top Rank schedule source"
         ]
+      },
+      {
+        "date": "2026-12-08",
+        "changes": [
+          "Replaced provisional status and reported venue with Top Rank confirmation; verified 17:00 PST PPV main-card start, promoters, titles and four broadcast bouts; Australian PPV availability remains unconfirmed"
+        ],
+        "version": 3
       }
     ]
   },
@@ -2958,20 +3037,23 @@
       "Most Valuable Promotions"
     ],
     "titles": [
-      "Eight-round professional cruiserweight bout; non-title"
+      "Eight-round professional cruiserweight bout; non-title",
+      "WBO, WBA and WBC super welterweight world title rematch: Chantelle Cameron vs Mikaela Mayer"
     ],
     "broadcast": {
-      "australia": "TBA"
+      "australia": "Foxtel Main Event PPV / DAZN PPV"
     },
     "main_card": [
       "Jake Paul vs Cédric Doumbé",
-      "Undercard TBA"
+      "Chantelle Cameron vs Mikaela Mayer",
+      "Alistair Overeem vs Jimi Manuwa",
+      "Jahmal Harvey vs Craig Morgan"
     ],
     "sources": [
       {
         "url": "https://www.mostvaluablepromotions.com/event/paul-vs-doumbe/",
         "publisher": "Most Valuable Promotions",
-        "checked_at": "2026-11-04T21:11:58+11:00"
+        "checked_at": "2026-12-08T22:51:18+11:00"
       },
       {
         "url": "https://www.mostvaluablepromotions.com/jake-paul-vs-cedric-doumbe-dubai-christmas-eve/",
@@ -2982,10 +3064,20 @@
         "url": "https://www.ringmagazine.com/events/45cB0rUXOuGGKj7JF83lTh",
         "publisher": "The Ring",
         "checked_at": "2026-11-04T21:11:58+11:00"
+      },
+      {
+        "url": "https://www.mostvaluablepromotions.com/jake-paul-vs-cedric-doumbe-prime-video-dazn-pay-per-view/",
+        "publisher": "Most Valuable Promotions",
+        "checked_at": "2026-12-08T22:51:18+11:00"
+      },
+      {
+        "url": "https://www.mostvaluablepromotions.com/chantelle-cameron-vs-mikaela-mayer-2-co-main-event-paul-vs-doumbe-dubai/",
+        "publisher": "Most Valuable Promotions",
+        "checked_at": "2026-12-08T22:51:18+11:00"
       }
     ],
     "uid": "mbc-2026-12-24-jake-paul-vs-cedric-doumbe@jk-0087.github.io",
-    "sequence": 1,
+    "sequence": 2,
     "history": [
       {
         "date": "2026-11-04",
@@ -2993,6 +3085,13 @@
           "Approved MVP card; published main-card time of 09:00 EST converts to 18:00 Dubai time; Australian broadcaster TBA"
         ],
         "version": 1
+      },
+      {
+        "date": "2026-12-08",
+        "changes": [
+          "Confirmed Australian PPV distribution through Foxtel Main Event and DAZN; added announced supporting bouts and Cameron vs Mayer unified title rematch"
+        ],
+        "version": 2
       }
     ]
   },
@@ -3072,7 +3171,7 @@
     },
     "main_card_start": {
       "value": "2027-02-20T17:00:00-07:00",
-      "confidence": "confirmed"
+      "confidence": "estimated"
     },
     "end": {
       "value": "2027-02-20T22:00:00-07:00",
@@ -3105,7 +3204,7 @@
       {
         "url": "https://www.mostvaluablepromotions.com/event/mvpw-09-dubois-vs-han/",
         "publisher": "Most Valuable Promotions",
-        "checked_at": "2026-11-11T21:24:15+11:00"
+        "checked_at": "2026-12-08T22:51:18+11:00"
       },
       {
         "url": "https://www.mostvaluablepromotions.com/mvpw-09-caroline-dubois-vs-stephanie-han-el-paso-february-20/",
@@ -3114,7 +3213,7 @@
       }
     ],
     "uid": "mbc-2027-02-20-caroline-dubois-vs-stephanie-han@jk-0087.github.io",
-    "sequence": 1,
+    "sequence": 2,
     "history": [
       {
         "date": "2026-11-11",
@@ -3122,6 +3221,13 @@
           "Approved title unification; MVP main-card timestamp is 00:00 UTC on February 21 (17:00 El Paso on February 20)"
         ],
         "version": 1
+      },
+      {
+        "date": "2026-12-08",
+        "changes": [
+          "MVP now lists the main-card start as TBA; retained previously listed instant only as an estimate, not a confirmed broadcast time"
+        ],
+        "version": 2
       }
     ]
   },
@@ -3162,14 +3268,17 @@
     },
     "main_card": [
       "Jarrell Miller vs Tony Yoka",
+      "Theo Allotey vs Charlie Edwards",
+      "Samuel Takyi vs Reece Bellotti",
       "Jonathan Tetteh vs Elvis Ahorgah",
-      "Further undercard TBA"
+      "Odel Kamara vs Opponent TBA",
+      "Divine Omojor vs Opponent TBA"
     ],
     "sources": [
       {
         "url": "https://www.matchroomboxing.com/events/miller-vs-yoka/",
         "publisher": "Matchroom Boxing",
-        "checked_at": "2026-11-12T21:30:10+11:00"
+        "checked_at": "2026-12-08T22:51:18+11:00"
       },
       {
         "url": "https://www.matchroomboxing.com/news/big-baby-miller-faces-tony-yoka-in-accra-on-december-20/",
@@ -3183,7 +3292,7 @@
       }
     ],
     "uid": "mbc-2026-12-20-jarrell-miller-vs-tony-yoka@jk-0087.github.io",
-    "sequence": 1,
+    "sequence": 2,
     "history": [
       {
         "date": "2026-11-12",
@@ -3191,6 +3300,13 @@
           "Approved with Matchroom confirmation of venue and DAZN coverage; main-card broadcast start remains estimated"
         ],
         "version": 1
+      },
+      {
+        "date": "2026-12-08",
+        "changes": [
+          "Added supporting bouts from the official Matchroom event card; broadcast time remains estimated"
+        ],
+        "version": 2
       }
     ]
   },

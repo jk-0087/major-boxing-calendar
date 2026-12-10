@@ -751,68 +751,73 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mbc-2026-12-11-fury-joshua@jk-0087.github.io
-DTSTAMP:20261001T062834Z
-LAST-MODIFIED:20261001T062834Z
-SEQUENCE:1
-DTSTART:20261211T190000Z
-DTEND:20261212T000000Z
+DTSTAMP:20261208T115118Z
+LAST-MODIFIED:20261208T115118Z
+SEQUENCE:2
+DTSTART:20261211T230000Z
+DTEND:20261212T040000Z
 SUMMARY:Tyson Fury vs Anthony Joshua
 LOCATION:Principality Stadium
 DESCRIPTION:Status\nOfficial\n\nPromotion\nThe Ring / Riyadh Season\, Match
  room Boxing\n\nCity\nCardiff\n\nCountry\nUnited Kingdom\n\nTitles\nMajor h
  eavyweight bout\; titles TBA\n\nAustralia\nNetflix\n\nMain Card Start (Syd
- ney)\n6:00 AM AEDT\, Sat 12 Dec 2026 (Estimated)\n\nVenue Local Start\n7:0
- 0 PM GMT\, Fri 11 Dec 2026 (Estimated)\n\nEstimated Finish\n11:00 AM AEDT\
- , Sat 12 Dec 2026 (Estimated)\n\nRing Walk\nTBA\n\nMain Card Bouts\nTyson 
- Fury vs Anthony Joshua\nUndercard TBA\n\nOfficial / Schedule Source\nhttps
- ://www.matchroomboxing.com/events/fury-vs-joshua/\n\nVerified\n01 Oct 2026
- \, 4:28 PM AEST
+ ney)\n10:00 AM AEDT\, Sat 12 Dec 2026 (Confirmed)\n\nVenue Local Start\n11
+ :00 PM GMT\, Fri 11 Dec 2026 (Confirmed)\n\nEstimated Finish\n3:00 PM AEDT
+ \, Sat 12 Dec 2026 (Estimated)\n\nRing Walk\nTBA\n\nMain Card Bouts\nTyson
+  Fury vs Anthony Joshua\nDeontay Wilder vs Martin Bakole\nMoses Jolly vs I
+ gor Adiel Macedo\nDa'Mazion Vanhouter vs Michael Essomba\n\nOfficial / Sch
+ edule Source\nhttps://www.matchroomboxing.com/events/fury-vs-joshua/\n\nVe
+ rified\n08 Dec 2026\, 10:51 PM AEDT
 URL:https://www.matchroomboxing.com/events/fury-vs-joshua/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mbc-2026-12-12-bivol-smith@jk-0087.github.io
-DTSTAMP:20261016T003727Z
-LAST-MODIFIED:20261016T003727Z
-SEQUENCE:1
+DTSTAMP:20261208T115118Z
+LAST-MODIFIED:20261208T115118Z
+SEQUENCE:2
 DTSTART:20261212T140000Z
 DTEND:20261212T190000Z
 SUMMARY:Dmitry Bivol vs Callum Smith
 LOCATION:UMMC Arena
-DESCRIPTION:Status\nOfficial\n\nPromotion\nMatchroom Boxing\n\nCity\nYekate
- rinburg\n\nCountry\nRussia\n\nTitles\nUnified light heavyweight world cham
- pionship\n\nAustralia\nTBA (DAZN reported\; Australian availability unconf
- irmed)\n\nMain Card Start (Sydney)\n1:00 AM AEDT\, Sun 13 Dec 2026 (Estima
- ted)\n\nVenue Local Start\n7:00 PM +05\, Sat 12 Dec 2026 (Estimated)\n\nEs
- timated Finish\n6:00 AM AEDT\, Sun 13 Dec 2026 (Estimated)\n\nRing Walk\nT
- BA\n\nMain Card Bouts\nDmitry Bivol vs Callum Smith\nUndercard TBA\n\nOffi
- cial / Schedule Source\nhttps://www.matchroomboxing.com/events/bivol-vs-sm
- ith/\n\nVerified\n16 Oct 2026\, 11:37 AM AEDT
+DESCRIPTION:Status\nOfficial\n\nPromotion\nMatchroom Boxing\, RCC Boxing Pr
+ omotions\n\nCity\nYekaterinburg\n\nCountry\nRussia\n\nTitles\nWBA\, IBF\, 
+ WBO and The Ring light heavyweight world championship\nWBA regular light h
+ eavyweight world title: Albert Ramirez vs Sharabutdin Ataev\n\nAustralia\n
+ DAZN\n\nMain Card Start (Sydney)\n1:00 AM AEDT\, Sun 13 Dec 2026 (Estimate
+ d)\n\nVenue Local Start\n7:00 PM +05\, Sat 12 Dec 2026 (Estimated)\n\nEsti
+ mated Finish\n6:00 AM AEDT\, Sun 13 Dec 2026 (Estimated)\n\nRing Walk\nTBA
+ \n\nMain Card Bouts\nDmitry Bivol vs Callum Smith\nAlbert Ramirez vs Shara
+ butdin Ataev\nBakhram Murtazaliev vs Johan Gonzalez\nVadim Tukov vs Lucas 
+ Bastida\nDenis Savitskiy vs Keyvan Safari\nRuslan Nikitin vs Magomed Tinov
+ asov\nAlmaz Orozbekov vs Mikhail Tarkhanov\n\nOfficial / Schedule Source\n
+ https://www.matchroomboxing.com/events/bivol-vs-smith/\n\nVerified\n08 Dec
+  2026\, 10:51 PM AEDT
 URL:https://www.matchroomboxing.com/events/bivol-vs-smith/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mbc-2026-12-13-erislandy-lara-vs-tim-tszyu@jk-0087.github.io
-DTSTAMP:20261104T101158Z
-LAST-MODIFIED:20261104T101158Z
-SEQUENCE:1
-DTSTART:20261212T233000Z
-DTEND:20261213T043000Z
+DTSTAMP:20261208T115118Z
+LAST-MODIFIED:20261208T115118Z
+SEQUENCE:2
+DTSTART:20261213T020000Z
+DTEND:20261213T070000Z
 SUMMARY:Erislandy Lara vs Tim Tszyu
 LOCATION:Cbus Super Stadium
 DESCRIPTION:Status\nOfficial\n\nPromotion\nNo Limit Boxing\, Premier Boxing
   Champions\n\nCity\nGold Coast\, Queensland\n\nCountry\nAustralia\n\nTitle
  s\nWBA middleweight world title\nWBA super featherweight world title: Elnu
  r Samedov vs Liam Wilson\n\nAustralia\nMain Event PPV on Kayo Sports\n\nMa
- in Card Start (Sydney)\n10:30 AM AEDT\, Sun 13 Dec 2026 (Confirmed)\n\nVen
- ue Local Start\n9:30 AM AEST\, Sun 13 Dec 2026 (Confirmed)\n\nEstimated Fi
- nish\n3:30 PM AEDT\, Sun 13 Dec 2026 (Estimated)\n\nRing Walk\nTBA\n\nMain
+ in Card Start (Sydney)\n1:00 PM AEDT\, Sun 13 Dec 2026 (Confirmed)\n\nVenu
+ e Local Start\n12:00 PM AEST\, Sun 13 Dec 2026 (Confirmed)\n\nEstimated Fi
+ nish\n6:00 PM AEDT\, Sun 13 Dec 2026 (Estimated)\n\nRing Walk\nTBA\n\nMain
   Card Bouts\nErislandy Lara vs Tim Tszyu\nJermell Charlo vs Brock Jarvis\n
- Elnur Samedov vs Liam Wilson\n\nOfficial / Schedule Source\nhttps://nolimi
- tboxing.com.au/events/tim-tszyu-vs-erislandy-lara\n\nVerified\n04 Nov 2026
- \, 9:11 PM AEDT
+ Elnur Samedov vs Liam Wilson\nKirra Ruston vs Sanderson Diaz\n\nOfficial /
+  Schedule Source\nhttps://nolimitboxing.com.au/events/tim-tszyu-vs-erislan
+ dy-lara\n\nVerified\n08 Dec 2026\, 10:51 PM AEDT
 URL:https://nolimitboxing.com.au/events/tim-tszyu-vs-erislandy-lara
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -842,31 +847,34 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mbc-2026-12-19-devin-haney-vs-liam-paro@jk-0087.github.io
-DTSTAMP:20261106T064940Z
-LAST-MODIFIED:20261106T064940Z
-SEQUENCE:2
+DTSTAMP:20261208T115118Z
+LAST-MODIFIED:20261208T115118Z
+SEQUENCE:3
 DTSTART:20261220T010000Z
 DTEND:20261220T060000Z
 SUMMARY:Devin Haney vs Liam Paro
-LOCATION:Chase Center (reported)
-DESCRIPTION:Status\nReported\; official announcement pending\n\nPromotion\n
- TBA\n\nCity\nSan Francisco\, California\n\nCountry\nUSA\n\nTitles\nReporte
- d WBO and IBF welterweight world title unification\n\nAustralia\nTBA\n\nMa
- in Card Start (Sydney)\n12:00 PM AEDT\, Sun 20 Dec 2026 (Estimated)\n\nVen
- ue Local Start\n5:00 PM PST\, Sat 19 Dec 2026 (Estimated)\n\nEstimated Fin
- ish\n5:00 PM AEDT\, Sun 20 Dec 2026 (Estimated)\n\nRing Walk\nTBA\n\nMain 
- Card Bouts\nDevin Haney vs Liam Paro\nUndercard TBA\n\nOfficial / Schedule
-  Source\nhttps://www.ringmagazine.com/events/4ZotPZfi94SjMQW7xcVTvM\n\nVer
- ified\n06 Nov 2026\, 5:49 PM AEDT
-URL:https://www.ringmagazine.com/events/4ZotPZfi94SjMQW7xcVTvM
+LOCATION:Chase Center
+DESCRIPTION:Status\nOfficial\n\nPromotion\nTop Rank\, Devin Haney Promotion
+ s\, No Limit Boxing\, TGB Promotions\n\nCity\nSan Francisco\, California\n
+ \nCountry\nUSA\n\nTitles\nWBO and IBF welterweight world title unification
+ \nWBC interim middleweight world title: Jesus Ramos vs Francis Hogan\n\nAu
+ stralia\nDAZN PPV (Australian availability unconfirmed)\n\nMain Card Start
+  (Sydney)\n12:00 PM AEDT\, Sun 20 Dec 2026 (Confirmed)\n\nVenue Local Star
+ t\n5:00 PM PST\, Sat 19 Dec 2026 (Confirmed)\n\nEstimated Finish\n5:00 PM 
+ AEDT\, Sun 20 Dec 2026 (Estimated)\n\nRing Walk\nTBA\n\nMain Card Bouts\nD
+ evin Haney vs Liam Paro\nBrian Norman Jr vs Abel Ramos\nTiger Johnson vs J
+ ulio Luna\nJesus Ramos vs Francis Hogan\n\nOfficial / Schedule Source\nhtt
+ ps://toprank.com/events/haney-vs-paro\n\nVerified\n08 Dec 2026\, 10:51 PM 
+ AEDT
+URL:https://toprank.com/events/haney-vs-paro
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mbc-2026-12-20-jarrell-miller-vs-tony-yoka@jk-0087.github.io
-DTSTAMP:20261112T103010Z
-LAST-MODIFIED:20261112T103010Z
-SEQUENCE:1
+DTSTAMP:20261208T115118Z
+LAST-MODIFIED:20261208T115118Z
+SEQUENCE:2
 DTSTART:20261220T190000Z
 DTEND:20261221T000000Z
 SUMMARY:Jarrell Miller vs Tony Yoka
@@ -877,55 +885,60 @@ DESCRIPTION:Status\nOfficial\n\nPromotion\nMatchroom Boxing\, Legacy Rise S
  \, Mon 21 Dec 2026 (Estimated)\n\nVenue Local Start\n7:00 PM GMT\, Sun 20 
  Dec 2026 (Estimated)\n\nEstimated Finish\n11:00 AM AEDT\, Mon 21 Dec 2026 
  (Estimated)\n\nRing Walk\nTBA\n\nMain Card Bouts\nJarrell Miller vs Tony Y
- oka\nJonathan Tetteh vs Elvis Ahorgah\nFurther undercard TBA\n\nOfficial /
-  Schedule Source\nhttps://www.matchroomboxing.com/events/miller-vs-yoka/\n
- \nVerified\n12 Nov 2026\, 9:30 PM AEDT
+ oka\nTheo Allotey vs Charlie Edwards\nSamuel Takyi vs Reece Bellotti\nJona
+ than Tetteh vs Elvis Ahorgah\nOdel Kamara vs Opponent TBA\nDivine Omojor v
+ s Opponent TBA\n\nOfficial / Schedule Source\nhttps://www.matchroomboxing.
+ com/events/miller-vs-yoka/\n\nVerified\n08 Dec 2026\, 10:51 PM AEDT
 URL:https://www.matchroomboxing.com/events/miller-vs-yoka/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mbc-2026-12-24-jake-paul-vs-cedric-doumbe@jk-0087.github.io
-DTSTAMP:20261104T101158Z
-LAST-MODIFIED:20261104T101158Z
-SEQUENCE:1
+DTSTAMP:20261208T115118Z
+LAST-MODIFIED:20261208T115118Z
+SEQUENCE:2
 DTSTART:20261224T140000Z
 DTEND:20261224T190000Z
 SUMMARY:Jake Paul vs Cédric Doumbé
 LOCATION:Coca-Cola Arena
 DESCRIPTION:Status\nOfficial\n\nPromotion\nMost Valuable Promotions\n\nCity
  \nDubai\n\nCountry\nUnited Arab Emirates\n\nTitles\nEight-round profession
- al cruiserweight bout\; non-title\n\nAustralia\nTBA\n\nMain Card Start (Sy
- dney)\n1:00 AM AEDT\, Fri 25 Dec 2026 (Confirmed)\n\nVenue Local Start\n6:
- 00 PM +04\, Thu 24 Dec 2026 (Confirmed)\n\nEstimated Finish\n6:00 AM AEDT\
- , Fri 25 Dec 2026 (Estimated)\n\nRing Walk\nTBA\n\nMain Card Bouts\nJake P
- aul vs Cédric Doumbé\nUndercard TBA\n\nOfficial / Schedule Source\nhttps
- ://www.mostvaluablepromotions.com/event/paul-vs-doumbe/\n\nVerified\n04 No
- v 2026\, 9:11 PM AEDT
+ al cruiserweight bout\; non-title\nWBO\, WBA and WBC super welterweight wo
+ rld title rematch: Chantelle Cameron vs Mikaela Mayer\n\nAustralia\nFoxtel
+  Main Event PPV / DAZN PPV\n\nMain Card Start (Sydney)\n1:00 AM AEDT\, Fri
+  25 Dec 2026 (Confirmed)\n\nVenue Local Start\n6:00 PM +04\, Thu 24 Dec 20
+ 26 (Confirmed)\n\nEstimated Finish\n6:00 AM AEDT\, Fri 25 Dec 2026 (Estima
+ ted)\n\nRing Walk\nTBA\n\nMain Card Bouts\nJake Paul vs Cédric Doumbé\nC
+ hantelle Cameron vs Mikaela Mayer\nAlistair Overeem vs Jimi Manuwa\nJahmal
+  Harvey vs Craig Morgan\n\nOfficial / Schedule Source\nhttps://www.mostval
+ uablepromotions.com/event/paul-vs-doumbe/\n\nVerified\n08 Dec 2026\, 10:51
+  PM AEDT
 URL:https://www.mostvaluablepromotions.com/event/paul-vs-doumbe/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mbc-2027-01-23-jacob-bank-vs-janibek-alimkhanuly@jk-0087.github.io
-DTSTAMP:20261025T015926Z
-LAST-MODIFIED:20261025T015926Z
-SEQUENCE:1
-DTSTART:20270123T170000Z
-DTEND:20270123T220000Z
+DTSTAMP:20261208T115118Z
+LAST-MODIFIED:20261208T115118Z
+SEQUENCE:2
+DTSTART:20270123T180000Z
+DTEND:20270123T230000Z
 SUMMARY:Jacob Bank vs Janibek Alimkhanuly
 LOCATION:Forum Horsens
 DESCRIPTION:Status\nOfficial\n\nPromotion\nPrimetime Boxing\, Gold Star Pro
  motions\, Top Rank\n\nCity\nHorsens\n\nCountry\nDenmark\n\nTitles\nVacant 
- WBO super middleweight world championship\n\nAustralia\nTBA (DAZN reported
- \; Australian availability unconfirmed)\n\nMain Card Start (Sydney)\n4:00 
- AM AEDT\, Sun 24 Jan 2027 (Estimated)\n\nVenue Local Start\n6:00 PM CET\, 
- Sat 23 Jan 2027 (Estimated)\n\nEstimated Finish\n9:00 AM AEDT\, Sun 24 Jan
-  2027 (Estimated)\n\nRing Walk\nTBA\n\nMain Card Bouts\nJacob Bank vs Jani
- bek Alimkhanuly\nUndercard TBA\n\nOfficial / Schedule Source\nhttps://www.
- ringmagazine.com/events/7BgYBO0plKaCQLdBG8vJ6t\n\nVerified\n25 Oct 2026\, 
- 12:59 PM AEDT
-URL:https://www.ringmagazine.com/events/7BgYBO0plKaCQLdBG8vJ6t
+ WBO super middleweight world championship\n\nAustralia\nDAZN\n\nMain Card 
+ Start (Sydney)\n5:00 AM AEDT\, Sun 24 Jan 2027 (Estimated)\n\nVenue Local 
+ Start\n7:00 PM CET\, Sat 23 Jan 2027 (Estimated)\n\nEstimated Finish\n10:0
+ 0 AM AEDT\, Sun 24 Jan 2027 (Estimated)\n\nRing Walk\nTBA\n\nMain Card Bou
+ ts\nJacob Bank vs Janibek Alimkhanuly\nMorten Givskov vs Opponent TBA\nTho
+ rbjørn Boudigaard vs Opponent TBA\nAhmad El Ahmad vs Opponent TBA\nDao At
+ thapon vs Opponent TBA\n\nOfficial / Schedule Source\nhttps://shop.primeti
+ meboxing.dk/arrangementer/vol11_thetakeover\n\nVerified\n08 Dec 2026\, 10:
+ 51 PM AEDT
+URL:https://shop.primetimeboxing.dk/arrangementer/vol11_thetakeover
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -976,9 +989,9 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mbc-2027-02-20-caroline-dubois-vs-stephanie-han@jk-0087.github.io
-DTSTAMP:20261111T102415Z
-LAST-MODIFIED:20261111T102415Z
-SEQUENCE:1
+DTSTAMP:20261208T115118Z
+LAST-MODIFIED:20261208T115118Z
+SEQUENCE:2
 DTSTART:20270221T000000Z
 DTEND:20270221T050000Z
 SUMMARY:Caroline Dubois vs Stephanie Han
@@ -986,12 +999,12 @@ LOCATION:GECU Arena at the Don Haskins Center
 DESCRIPTION:Status\nOfficial\n\nPromotion\nMost Valuable Promotions\n\nCity
  \nEl Paso\, Texas\n\nCountry\nUSA\n\nTitles\nWBA\, WBC and WBO lightweight
   world title unification\n\nAustralia\nTBA\n\nMain Card Start (Sydney)\n11
- :00 AM AEDT\, Sun 21 Feb 2027 (Confirmed)\n\nVenue Local Start\n5:00 PM MS
- T\, Sat 20 Feb 2027 (Confirmed)\n\nEstimated Finish\n4:00 PM AEDT\, Sun 21
+ :00 AM AEDT\, Sun 21 Feb 2027 (Estimated)\n\nVenue Local Start\n5:00 PM MS
+ T\, Sat 20 Feb 2027 (Estimated)\n\nEstimated Finish\n4:00 PM AEDT\, Sun 21
   Feb 2027 (Estimated)\n\nRing Walk\nTBA\n\nMain Card Bouts\nCaroline Duboi
  s vs Stephanie Han\nUndercard TBA\n\nOfficial / Schedule Source\nhttps://w
- ww.mostvaluablepromotions.com/event/mvpw-09-dubois-vs-han/\n\nVerified\n11
-  Nov 2026\, 9:24 PM AEDT
+ ww.mostvaluablepromotions.com/event/mvpw-09-dubois-vs-han/\n\nVerified\n08
+  Dec 2026\, 10:51 PM AEDT
 URL:https://www.mostvaluablepromotions.com/event/mvpw-09-dubois-vs-han/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
