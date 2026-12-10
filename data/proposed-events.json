@@ -1,19 +1,5 @@
 [
   {
-    "title": "Diaz vs Chaves",
-    "date": "2026-12-10",
-    "source": "https://www.matchroomboxing.com/events/diaz-vs-chaves/",
-    "card_role": "main_event",
-    "score": 0.408
-  },
-  {
-    "title": "Justis Huni vs Jeamie Tshikeva",
-    "date": "2026-12-10",
-    "source": "https://www.ringmagazine.com/events/4CUdvkHd89XdcHblbUZiYI",
-    "card_role": "main_event",
-    "score": 0.348
-  },
-  {
     "title": "Fury vs Joshua Final Press Conference",
     "date": "2026-12-11",
     "source": "https://www.ufc.com/video/162547",
@@ -54,5 +40,12 @@
     "source": "https://www.ringmagazine.com/events/5fXoz6Bcg9PiRlxT5eSrcN",
     "card_role": "main_event",
     "score": 0.312
+  },
+  {
+    "title": "Ryan Garcia vs Teofimo Lopez",
+    "date": "2027-02-06",
+    "source": "https://www.ringmagazine.com/events/2erlPrvziZoOpwr2BHQrfm",
+    "card_role": "main_event",
+    "score": 0.279
   }
 ]
