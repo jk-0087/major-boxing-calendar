@@ -56,11 +56,19 @@ Golden Boy supports featured and split-heading cards. For listing-only cards the
 
 ## Approved card review
 
-The independent read-only `Review approved cards` workflow runs daily at 20:43 UTC. It checks each upcoming card's primary source weekly, then daily from seven days before the start (Sydney calendar days). Completed and cancelled cards are excluded. Only allowlisted HTTPS hosts are fetched; redirects, unrecognised pages and missing fighter names require manual checks.
+The `Review approved cards` workflow runs daily at 20:43 UTC. It checks each upcoming card's primary source weekly, then daily from seven days before the start (Sydney calendar days). Completed and cancelled cards are excluded. Only allowlisted HTTPS hosts are fetched; redirects, unrecognised pages and missing fighter names require manual checks.
 
-The first check, a new revision or a cache reset establishes a baseline. Later checks compare relevant page excerpts for timing, broadcasters, venue, titles, bouts and possible postponement or cancellation. The 14-day `approved-card-review` artifact includes current fields and evidence; changes are leads, not verified facts. Failed checks preserve the previous evidence and retry on the next run. Review the original source before using `maintain.py update`. No approved details, timestamps or revisions are written by this workflow.
+Each check, including the first, can fill verified gaps on future official cards with matching headliners and venue dates:
 
-For a local check, run `python -m scripts.verify_cards DIRECTORY` with an existing scratch directory outside the repo. It writes `approved-snapshots.json` and `card-review.json`. Reuse the directory to respect the check schedule.
+- Matchroom, Queensberry and MVP event pages: append explicitly paired supporting bouts or fill a named fighter's TBA opponent. Never remove known bouts or replace known opponents.
+- MVP: fill a missing venue name when the city matches, and a missing Australian broadcaster from the main-card AU distribution list only.
+- MVP: replace an estimated start only when the labelled main-card time and timestamp agree with the event header. Keep the same venue and Sydney dates. Shift an estimated finish by the same interval, never a confirmed finish or ring walk.
+
+Other sources, unstructured text, conflicting evidence, cancellations, date changes, confirmed starts, headliner changes and title changes require manual review. The 14-day `approved-card-review` artifact contains evidence, proposed fields and manual checks. A baseline reset does not authorise changes based on text differences. Failed fetches retain previous evidence.
+
+Validated updates keep the UID and add one revision per changed card. The workflow shares the publishing queue, tests before committing and deploys the regenerated files after a successful push. No changes means no commit or deployment.
+
+For a local preview, run `python -m scripts.verify_cards DIRECTORY` with an existing scratch directory outside the repo. It writes `approved-snapshots.json` and `card-review.json`. Reuse the directory to respect the check schedule. Use a fresh directory with `--apply` to recheck and write safe updates locally. The command itself never commits or pushes.
 
 ## Local checks and discovery previews
 
@@ -81,7 +89,7 @@ python scripts/discover.py --report /tmp/boxing-preview.json
 python scripts/discover.py --apply --report /tmp/boxing-discovery.json
 ```
 
-Discovery exits with `10` when approved events changed, `0` otherwise; other exit codes indicate failure. Date-only discoveries never supply or change broadcast start times. New events, cancellations and verified detail/time changes require review.
+Discovery exits with `10` when approved events changed, `0` otherwise; other exit codes indicate failure. Date-only discoveries never supply or change broadcast start times. New events and cancellations always require manual review.
 
 ## Approving and maintaining events
 

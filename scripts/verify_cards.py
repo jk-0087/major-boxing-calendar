@@ -1,6 +1,7 @@
-"""Read-only review of approved card pages; never writes calendar data."""
+"""Preview approved card updates, or apply verified gaps with --apply."""
 from __future__ import annotations
 
+import argparse
 import json
 import re
 import sys
@@ -12,7 +13,9 @@ from urllib.parse import urlsplit
 import requests
 from bs4 import BeautifulSoup
 
-from scripts.generate import current_time, parse_dt
+from scripts.enrich import propose
+from scripts.generate import current_time, parse_dt, render
+from scripts.maintain import prepare_change
 from scripts.sources import http
 
 # Only approved primary pages on known hosts. Never follow scraped links.
@@ -103,7 +106,8 @@ def review(events, previous, now, read=fetch):
         row = {"title": event["title"], "url": url, "uid": uid,
                "current": {k: event[k] for k in ("main_card_start", "venue", "broadcast", "titles", "main_card")}}
         try:
-            signals = extract(read(url), event)
+            html = read(url)
+            signals = extract(html, event)
         except (requests.RequestException, ValueError) as exc:
             return old, dict(row, error=str(exc)[:200])
         baseline = old.get("signals", {})
@@ -112,7 +116,13 @@ def review(events, previous, now, read=fetch):
                 for key in PATTERNS if signals.get(key) != baseline.get(key)}
         snapshot = {"sequence": event["sequence"], "url": url, "near": near,
                     "checked_at": now.isoformat(), "signals": signals}
-        return snapshot, dict(row, baseline=not old, changes=diff, status_warning=bool(signals.get("status")))
+        row.update(baseline=not old, changes=diff, status_warning=bool(signals.get("status")))
+        if not row["status_warning"]:
+            try:
+                row["proposed"] = propose(html, event, now)
+            except ValueError as exc:
+                row["manual"] = str(exc)
+        return snapshot, row
 
     pending = [e for e in events if e["status"] != "Cancelled" and parse_dt(e["end"]["value"]) > now]
     state, rows = {}, []
@@ -125,15 +135,42 @@ def review(events, previous, now, read=fetch):
     return state, rows
 
 
+def apply_updates(events, staged, rows, now):
+    for row in rows:
+        patch = row.get("proposed")
+        if not patch:
+            continue
+        events, _ = prepare_change(
+            events, staged, "update", row["uid"], patch,
+            "Verified promoter update: " + ", ".join(sorted(patch)), now,
+        )
+    return events
+
+
 def main():
     from zoneinfo import ZoneInfo
-    cache = Path(sys.argv[1]) / "approved-snapshots.json"
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("directory", type=Path)
+    parser.add_argument("--apply", action="store_true")
+    args = parser.parse_args()
+    cache = args.directory / "approved-snapshots.json"
     previous = json.loads(cache.read_text()) if cache.exists() else {}
     events = json.loads(Path("data/events.json").read_text())
     now = current_time().astimezone(ZoneInfo("Australia/Sydney"))
     state, rows = review(events, previous, now)
-    print("## Approved card review — evidence only\n")
-    print(f"{len(rows)} cards checked. See the review artifact for details. No calendar changes applied.\n")
+    pending = [row for row in rows if row.get("proposed")]
+    if args.apply and pending:
+        staged = json.loads(Path("data/proposed-events.json").read_text())
+        updated = apply_updates(events, staged, rows, now)
+        calendar, website = render(updated, now)
+        Path("data/events.json").write_text(json.dumps(updated, indent=2, ensure_ascii=False) + "\n")
+        Path("major-boxing-calendar.ics").write_bytes(calendar.encode("utf-8"))
+        Path("index.html").write_text(website)
+        for row in pending:
+            state[row["uid"]]["sequence"] += 1
+    print("## Approved card review\n")
+    mode = "applied" if args.apply else "proposed"
+    print(f"{len(rows)} cards checked. Updates {mode}: {len(pending)}. See review artifact for details.\n")
     for row in rows:
         if "error" in row:
             label = "manual check required"
@@ -143,12 +180,16 @@ def main():
             label = ", ".join(row["changes"]) or "unchanged"
         if row.get("status_warning"):
             label = "possible cancellation or schedule change — check source; " + label
+        if row.get("manual"):
+            label += "; check manually: " + row["manual"]
+        if row.get("proposed"):
+            label += f"; {mode}: " + ", ".join(row["proposed"])
         print(f"- {row['title']}: {label}")
-        if row.get("error") or row.get("status_warning") or (not row.get("baseline") and row.get("changes")):
+        if row.get("error") or row.get("manual") or row.get("status_warning") or (not row.get("baseline") and row.get("changes")):
             print(f"::warning title=Review approved card::{row['title']} — {label}", file=sys.stderr)
     cache.write_text(json.dumps(state, ensure_ascii=False))
     cache.with_name("card-review.json").write_text(json.dumps(
-        {"checked_at": now.isoformat(), "cards": rows}, indent=2, ensure_ascii=False
+        {"checked_at": now.isoformat(), "mode": mode, "cards": rows}, indent=2, ensure_ascii=False
     ))
 
 

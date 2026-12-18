@@ -6,32 +6,61 @@ on:
 permissions:
   contents: read
 concurrency:
-  group: approved-card-review
+  group: boxing-calendar-main-writer
   cancel-in-progress: false
+  queue: max
 jobs:
   review:
     if: github.ref == 'refs/heads/main'
+    permissions:
+      contents: write
+    outputs:
+      changed: ${{ steps.pages.outputs.changed }}
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
         with:
-          persist-credentials: false
+          ref: main
       - uses: ./.github/actions/setup-calendar
       - uses: actions/cache/restore@v4
         with:
           path: ${{ runner.temp }}/approved-snapshots.json
-          key: approved-v1-${{ github.run_id }}-${{ github.run_attempt }}
-          restore-keys: approved-v1-
-      - name: Compare primary sources with previous evidence
-        run: python -m scripts.verify_cards "$RUNNER_TEMP" >> "$GITHUB_STEP_SUMMARY"
+          key: approved-v2-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: approved-v2-
+      - name: Review and fill verified gaps
+        run: python -m scripts.verify_cards "$RUNNER_TEMP" --apply >> "$GITHUB_STEP_SUMMARY"
+      - run: python scripts/validate.py --previous-ref HEAD
+      - run: python -m pytest -q
       - uses: actions/upload-artifact@v4
         with:
           name: approved-card-review
           path: ${{ runner.temp }}/card-review.json
           retention-days: 14
           if-no-files-found: error
+      - name: Commit validated updates
+        id: commit
+        run: |
+          git add data/events.json index.html major-boxing-calendar.ics
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Fill verified details on approved boxing cards"
+          git push origin HEAD:main
+          echo "updated=true" >> "$GITHUB_OUTPUT"
+      - uses: ./.github/actions/prepare-pages
+        id: pages
+        if: steps.commit.outputs.updated == 'true'
       - uses: actions/cache/save@v4
         with:
           path: ${{ runner.temp }}/approved-snapshots.json
-          key: approved-v1-${{ github.run_id }}-${{ github.run_attempt }}
+          key: approved-v2-${{ github.run_id }}-${{ github.run_attempt }}
+
+  publish:
+    needs: review
+    if: needs.review.outputs.changed == 'true'
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    uses: ./.github/workflows/deploy-pages.yml
