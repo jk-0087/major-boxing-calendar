@@ -988,6 +988,77 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:mbc-2027-02-06-moses-itauma-vs-arslanbek-makhmudov@jk-0087.github.io
+DTSTAMP:20261218T050314Z
+LAST-MODIFIED:20261218T050314Z
+SEQUENCE:1
+DTSTART:20270206T190000Z
+DTEND:20270207T000000Z
+SUMMARY:Moses Itauma vs Arslanbek Makhmudov
+LOCATION:The O2
+DESCRIPTION:Status\nOfficial\n\nPromotion\nQueensberry Promotions\n\nCity\n
+ London\n\nCountry\nUnited Kingdom\n\nTitles\nHeavyweight bout\; no title a
+ nnounced\n\nAustralia\nDAZN\n\nMain Card Start (Sydney)\n6:00 AM AEDT\, Su
+ n 7 Feb 2027 (Estimated)\n\nVenue Local Start\n7:00 PM GMT\, Sat 6 Feb 202
+ 7 (Estimated)\n\nEstimated Finish\n11:00 AM AEDT\, Sun 7 Feb 2027 (Estimat
+ ed)\n\nRing Walk\nTBA\n\nMain Card Bouts\nMoses Itauma vs Arslanbek Makhmu
+ dov\nUndercard TBA\n\nOfficial / Schedule Source\nhttps://queensberry.co.u
+ k/pages/moses-vs-makhmudov-magnificent-7\n\nVerified\n18 Dec 2026\, 4:03 P
+ M AEDT
+URL:https://queensberry.co.uk/pages/moses-vs-makhmudov-magnificent-7
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mbc-2027-02-06-ryan-garcia-vs-teofimo-lopez@jk-0087.github.io
+DTSTAMP:20261218T050315Z
+LAST-MODIFIED:20261218T050315Z
+SEQUENCE:1
+DTSTART:20270207T010000Z
+DTEND:20270207T060000Z
+SUMMARY:Ryan Garcia vs Teofimo Lopez
+LOCATION:MGM Grand Garden Arena
+DESCRIPTION:Status\nOfficial\n\nPromotion\nKingRy Promotions\, Golden Boy P
+ romotions\n\nCity\nLas Vegas\n\nCountry\nUnited States\n\nTitles\nWBC and 
+ WBA welterweight world title unification (12 rounds)\n\nAustralia\nDAZN PP
+ V\n\nMain Card Start (Sydney)\n12:00 PM AEDT\, Sun 7 Feb 2027 (Estimated)\
+ n\nVenue Local Start\n5:00 PM PST\, Sat 6 Feb 2027 (Estimated)\n\nEstimate
+ d Finish\n5:00 PM AEDT\, Sun 7 Feb 2027 (Estimated)\n\nRing Walk\nTBA\n\nM
+ ain Card Bouts\nRyan Garcia vs Teofimo Lopez\nUndercard TBA\n\nOfficial / 
+ Schedule Source\nhttps://newsroom.mgmresorts.com/press-releases?item=12308
+ 0\n\nVerified\n18 Dec 2026\, 4:03 PM AEDT
+URL:https://newsroom.mgmresorts.com/press-releases?item=123080
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mbc-2027-02-14-junto-nakatani-vs-ramon-cardenas@jk-0087.github.io
+DTSTAMP:20261218T050315Z
+LAST-MODIFIED:20261218T050315Z
+SEQUENCE:1
+DTSTART:20270214T080000Z
+DTEND:20270214T130000Z
+SUMMARY:Junto Nakatani vs Ramon Cardenas
+LOCATION:Ryogoku Kokugikan
+DESCRIPTION:Status\nOfficial\n\nPromotion\nTeiken Promotions\n\nCity\nTokyo
+ \n\nCountry\nJapan\n\nTitles\nWBC interim super bantamweight world title\n
+ IBF super flyweight world title\nWBO flyweight world title\nWBO minimumwei
+ ght world title\n\nAustralia\nTBA (DAZN international coverage reported\; 
+ Australia unconfirmed)\n\nMain Card Start (Sydney)\n7:00 PM AEDT\, Sun 14 
+ Feb 2027 (Estimated)\n\nVenue Local Start\n5:00 PM JST\, Sun 14 Feb 2027 (
+ Estimated)\n\nEstimated Finish\n12:00 AM AEDT\, Mon 15 Feb 2027 (Estimated
+ )\n\nRing Walk\nTBA\n\nMain Card Bouts\nJunto Nakatani vs Ramon Cardenas\n
+ Andrew Moloney vs Kyosuke Takami\nAnthony Olascuaga vs Kosuke Tomioka\nRyu
+ sei Matsumoto vs Junior Leandro Zarate\n\nOfficial / Schedule Source\nhttp
+ s://wbcboxing.com/en/junto-nakatani-and-ramon-cardenas-to-fight-for-wbc-in
+ terim-super-bantamweight-title-in-tokyo/\n\nVerified\n18 Dec 2026\, 4:03 P
+ M AEDT
+URL:https://wbcboxing.com/en/junto-nakatani-and-ramon-cardenas-to-fight-for
+ -wbc-interim-super-bantamweight-title-in-tokyo/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:mbc-2027-02-20-caroline-dubois-vs-stephanie-han@jk-0087.github.io
 DTSTAMP:20261208T115118Z
 LAST-MODIFIED:20261208T115118Z

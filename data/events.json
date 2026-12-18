@@ -3496,5 +3496,212 @@
         "version": 1
       }
     ]
+  },
+  {
+    "status": "Official",
+    "title": "Moses Itauma vs Arslanbek Makhmudov",
+    "fighters": {
+      "red": "Moses Itauma",
+      "blue": "Arslanbek Makhmudov"
+    },
+    "main_card_start": {
+      "value": "2027-02-06T19:00:00+00:00",
+      "confidence": "estimated"
+    },
+    "end": {
+      "value": "2027-02-07T00:00:00+00:00",
+      "confidence": "estimated"
+    },
+    "ring_walk": {
+      "value": null,
+      "confidence": "tba"
+    },
+    "venue": {
+      "name": "The O2",
+      "city": "London",
+      "country": "United Kingdom",
+      "timezone": "Europe/London"
+    },
+    "promotion": [
+      "Queensberry Promotions"
+    ],
+    "titles": [
+      "Heavyweight bout; no title announced"
+    ],
+    "broadcast": {
+      "australia": "DAZN"
+    },
+    "main_card": [
+      "Moses Itauma vs Arslanbek Makhmudov",
+      "Undercard TBA"
+    ],
+    "sources": [
+      {
+        "url": "https://queensberry.co.uk/pages/moses-vs-makhmudov-magnificent-7",
+        "publisher": "Queensberry Promotions",
+        "checked_at": "2026-12-18T05:03:14+00:00"
+      }
+    ],
+    "uid": "mbc-2027-02-06-moses-itauma-vs-arslanbek-makhmudov@jk-0087.github.io",
+    "sequence": 1,
+    "history": [
+      {
+        "date": "2026-12-18",
+        "changes": [
+          "Approved announced main event; main-card broadcast start and finish estimated pending official times"
+        ],
+        "version": 1
+      }
+    ]
+  },
+  {
+    "status": "Official",
+    "title": "Ryan Garcia vs Teofimo Lopez",
+    "fighters": {
+      "red": "Ryan Garcia",
+      "blue": "Teofimo Lopez"
+    },
+    "main_card_start": {
+      "value": "2027-02-06T17:00:00-08:00",
+      "confidence": "estimated"
+    },
+    "end": {
+      "value": "2027-02-06T22:00:00-08:00",
+      "confidence": "estimated"
+    },
+    "ring_walk": {
+      "value": null,
+      "confidence": "tba"
+    },
+    "venue": {
+      "name": "MGM Grand Garden Arena",
+      "city": "Las Vegas",
+      "country": "United States",
+      "timezone": "America/Los_Angeles"
+    },
+    "promotion": [
+      "KingRy Promotions",
+      "Golden Boy Promotions"
+    ],
+    "titles": [
+      "WBC and WBA welterweight world title unification (12 rounds)"
+    ],
+    "broadcast": {
+      "australia": "DAZN PPV"
+    },
+    "main_card": [
+      "Ryan Garcia vs Teofimo Lopez",
+      "Undercard TBA"
+    ],
+    "sources": [
+      {
+        "url": "https://newsroom.mgmresorts.com/press-releases?item=123080",
+        "publisher": "MGM Resorts",
+        "checked_at": "2026-12-18T05:03:14+00:00"
+      },
+      {
+        "url": "https://www.si.com/fannation/boxing/ryan-garcia-and-teofimo-lopez-unification-fight-confirmed-details",
+        "publisher": "Sports Illustrated",
+        "checked_at": "2026-12-18T05:03:14+00:00"
+      },
+      {
+        "url": "https://www.ringmagazine.com/events/2erlPrvziZoOpwr2BHQrfm",
+        "publisher": "Approved schedule source",
+        "checked_at": "2026-12-18T05:03:15+00:00"
+      }
+    ],
+    "uid": "mbc-2027-02-06-ryan-garcia-vs-teofimo-lopez@jk-0087.github.io",
+    "sequence": 1,
+    "history": [
+      {
+        "date": "2026-12-18",
+        "changes": [
+          "Approved announced main event; main-card broadcast start and finish estimated pending official times"
+        ],
+        "version": 1
+      }
+    ]
+  },
+  {
+    "status": "Official",
+    "title": "Junto Nakatani vs Ramon Cardenas",
+    "fighters": {
+      "red": "Junto Nakatani",
+      "blue": "Ramon Cardenas"
+    },
+    "main_card_start": {
+      "value": "2027-02-14T17:00:00+09:00",
+      "confidence": "estimated"
+    },
+    "end": {
+      "value": "2027-02-14T22:00:00+09:00",
+      "confidence": "estimated"
+    },
+    "ring_walk": {
+      "value": null,
+      "confidence": "tba"
+    },
+    "venue": {
+      "name": "Ryogoku Kokugikan",
+      "city": "Tokyo",
+      "country": "Japan",
+      "timezone": "Asia/Tokyo"
+    },
+    "promotion": [
+      "Teiken Promotions"
+    ],
+    "titles": [
+      "WBC interim super bantamweight world title",
+      "IBF super flyweight world title",
+      "WBO flyweight world title",
+      "WBO minimumweight world title"
+    ],
+    "broadcast": {
+      "australia": "TBA (DAZN international coverage reported; Australia unconfirmed)"
+    },
+    "main_card": [
+      "Junto Nakatani vs Ramon Cardenas",
+      "Andrew Moloney vs Kyosuke Takami",
+      "Anthony Olascuaga vs Kosuke Tomioka",
+      "Ryusei Matsumoto vs Junior Leandro Zarate"
+    ],
+    "sources": [
+      {
+        "url": "https://wbcboxing.com/en/junto-nakatani-and-ramon-cardenas-to-fight-for-wbc-interim-super-bantamweight-title-in-tokyo/",
+        "publisher": "World Boxing Council",
+        "checked_at": "2026-12-18T05:03:14+00:00"
+      },
+      {
+        "url": "https://dazngroup.com/press-room/1217/",
+        "publisher": "DAZN",
+        "checked_at": "2026-12-18T05:03:14+00:00"
+      },
+      {
+        "url": "https://www.ringmagazine.com/news/nakatani-cardenas-set-for-feb-14-in-tokyo-4Xt00lYV9KFzXKgTWZBj4A",
+        "publisher": "The Ring",
+        "checked_at": "2026-12-18T05:03:14+00:00"
+      },
+      {
+        "url": "https://fightnews.com/japan-update-part-three-nakatani-cardenas-to-collide-for-vacant-interim-wbc-122lb-belt/202780",
+        "publisher": "Fightnews",
+        "checked_at": "2026-12-18T05:03:14+00:00"
+      },
+      {
+        "url": "https://www.ringmagazine.com/events/5JzJcBwN5739mPP7pAPQJG",
+        "publisher": "Approved schedule source",
+        "checked_at": "2026-12-18T05:03:15+00:00"
+      }
+    ],
+    "uid": "mbc-2027-02-14-junto-nakatani-vs-ramon-cardenas@jk-0087.github.io",
+    "sequence": 1,
+    "history": [
+      {
+        "date": "2026-12-18",
+        "changes": [
+          "Approved announced main event; main-card broadcast start and finish estimated pending official times"
+        ],
+        "version": 1
+      }
+    ]
   }
 ]
