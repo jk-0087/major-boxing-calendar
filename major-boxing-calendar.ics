@@ -824,9 +824,9 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mbc-2026-12-19-cacace-ball@jk-0087.github.io
-DTSTAMP:20261016T003727Z
-LAST-MODIFIED:20261016T003727Z
-SEQUENCE:1
+DTSTAMP:20261218T081947Z
+LAST-MODIFIED:20261218T081947Z
+SEQUENCE:2
 DTSTART:20261219T190000Z
 DTEND:20261220T000000Z
 SUMMARY:Anthony Cacace vs Nick Ball
@@ -836,10 +836,12 @@ DESCRIPTION:Status\nOfficial\n\nPromotion\nQueensberry Promotions\n\nCity\n
  d championship\n\nAustralia\nDAZN\n\nMain Card Start (Sydney)\n6:00 AM AED
  T\, Sun 20 Dec 2026 (Estimated)\n\nVenue Local Start\n7:00 PM GMT\, Sat 19
   Dec 2026 (Estimated)\n\nEstimated Finish\n11:00 AM AEDT\, Sun 20 Dec 2026
-  (Estimated)\n\nRing Walk\nTBA\n\nMain Card Bouts\nAnthony Cacace vs Nick 
- Ball\nUndercard TBA\n\nOfficial / Schedule Source\nhttps://queensberry.co.
- uk/pages/anthony-cacace-vs-nick-ball-weight-for-it\n\nVerified\n16 Oct 202
- 6\, 11:37 AM AEDT
+  (Estimated)\n\nRing Walk\n9:30 AM AEDT\, Sun 20 Dec 2026 (Estimated)\n\nM
+ ain Card Bouts\nAnthony Cacace vs Nick Ball\nLewis Crocker vs Owen Cooper\
+ nAdam Olaniyan vs Olexandr Streltsov\nSteven Cairns vs Josh Blenkiron\nHen
+ ry Turner vs Tyrone McKenna\n\nOfficial / Schedule Source\nhttps://queensb
+ erry.co.uk/pages/anthony-cacace-vs-nick-ball-weight-for-it\n\nVerified\n18
+  Dec 2026\, 7:19 PM AEDT
 URL:https://queensberry.co.uk/pages/anthony-cacace-vs-nick-ball-weight-for-
  it
 STATUS:CONFIRMED
@@ -847,9 +849,9 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mbc-2026-12-19-devin-haney-vs-liam-paro@jk-0087.github.io
-DTSTAMP:20261208T115118Z
-LAST-MODIFIED:20261208T115118Z
-SEQUENCE:3
+DTSTAMP:20261218T081947Z
+LAST-MODIFIED:20261218T081947Z
+SEQUENCE:4
 DTSTART:20261220T010000Z
 DTEND:20261220T060000Z
 SUMMARY:Devin Haney vs Liam Paro
@@ -858,61 +860,64 @@ DESCRIPTION:Status\nOfficial\n\nPromotion\nTop Rank\, Devin Haney Promotion
  s\, No Limit Boxing\, TGB Promotions\n\nCity\nSan Francisco\, California\n
  \nCountry\nUSA\n\nTitles\nWBO and IBF welterweight world title unification
  \nWBC interim middleweight world title: Jesus Ramos vs Francis Hogan\n\nAu
- stralia\nDAZN PPV (Australian availability unconfirmed)\n\nMain Card Start
-  (Sydney)\n12:00 PM AEDT\, Sun 20 Dec 2026 (Confirmed)\n\nVenue Local Star
- t\n5:00 PM PST\, Sat 19 Dec 2026 (Confirmed)\n\nEstimated Finish\n5:00 PM 
- AEDT\, Sun 20 Dec 2026 (Estimated)\n\nRing Walk\nTBA\n\nMain Card Bouts\nD
- evin Haney vs Liam Paro\nBrian Norman Jr vs Abel Ramos\nTiger Johnson vs J
- ulio Luna\nJesus Ramos vs Francis Hogan\n\nOfficial / Schedule Source\nhtt
- ps://toprank.com/events/haney-vs-paro\n\nVerified\n08 Dec 2026\, 10:51 PM 
- AEDT
+ stralia\nMain Event PPV on Foxtel and Kayo Sports\n\nMain Card Start (Sydn
+ ey)\n12:00 PM AEDT\, Sun 20 Dec 2026 (Confirmed)\n\nVenue Local Start\n5:0
+ 0 PM PST\, Sat 19 Dec 2026 (Confirmed)\n\nEstimated Finish\n5:00 PM AEDT\,
+  Sun 20 Dec 2026 (Estimated)\n\nRing Walk\n3:00 PM AEDT\, Sun 20 Dec 2026 
+ (Estimated)\n\nMain Card Bouts\nDevin Haney vs Liam Paro\nBrian Norman Jr 
+ vs Abel Ramos\nTiger Johnson vs Julio Luna\nJesus Ramos vs Francis Hogan\n
+ \nOfficial / Schedule Source\nhttps://toprank.com/events/haney-vs-paro\n\n
+ Verified\n18 Dec 2026\, 7:19 PM AEDT
 URL:https://toprank.com/events/haney-vs-paro
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mbc-2026-12-20-jarrell-miller-vs-tony-yoka@jk-0087.github.io
-DTSTAMP:20261208T115118Z
-LAST-MODIFIED:20261208T115118Z
-SEQUENCE:2
+DTSTAMP:20261218T081947Z
+LAST-MODIFIED:20261218T081947Z
+SEQUENCE:3
 DTSTART:20261220T190000Z
 DTEND:20261221T000000Z
 SUMMARY:Jarrell Miller vs Tony Yoka
 LOCATION:The Grand Arena\, Accra International Conference Centre
 DESCRIPTION:Status\nOfficial\n\nPromotion\nMatchroom Boxing\, Legacy Rise S
- ports\n\nCity\nAccra\n\nCountry\nGhana\n\nTitles\nHeavyweight bout\; no ti
- tle announced\n\nAustralia\nDAZN\n\nMain Card Start (Sydney)\n6:00 AM AEDT
- \, Mon 21 Dec 2026 (Estimated)\n\nVenue Local Start\n7:00 PM GMT\, Sun 20 
- Dec 2026 (Estimated)\n\nEstimated Finish\n11:00 AM AEDT\, Mon 21 Dec 2026 
- (Estimated)\n\nRing Walk\nTBA\n\nMain Card Bouts\nJarrell Miller vs Tony Y
- oka\nTheo Allotey vs Charlie Edwards\nSamuel Takyi vs Reece Bellotti\nJona
- than Tetteh vs Elvis Ahorgah\nOdel Kamara vs Opponent TBA\nDivine Omojor v
- s Opponent TBA\n\nOfficial / Schedule Source\nhttps://www.matchroomboxing.
- com/events/miller-vs-yoka/\n\nVerified\n08 Dec 2026\, 10:51 PM AEDT
+ ports\n\nCity\nAccra\n\nCountry\nGhana\n\nTitles\n12-round heavyweight bou
+ t\; no title announced\nWBO Global super flyweight title: Theo Allotey vs 
+ Charlie Edwards\n\nAustralia\nDAZN\n\nMain Card Start (Sydney)\n6:00 AM AE
+ DT\, Mon 21 Dec 2026 (Estimated)\n\nVenue Local Start\n7:00 PM GMT\, Sun 2
+ 0 Dec 2026 (Estimated)\n\nEstimated Finish\n11:00 AM AEDT\, Mon 21 Dec 202
+ 6 (Estimated)\n\nRing Walk\nTBA\n\nMain Card Bouts\nJarrell Miller vs Tony
+  Yoka\nTheo Allotey vs Charlie Edwards\nSamuel Takyi vs Reece Bellotti\nJo
+ nathan Tetteh vs Elvis Ahorgah\nOdel Kamara vs Ally Mbukwa\nDivine Omojor 
+ vs Ignatius Onyango\n\nOfficial / Schedule Source\nhttps://www.matchroombo
+ xing.com/events/miller-vs-yoka/\n\nVerified\n18 Dec 2026\, 7:19 PM AEDT
 URL:https://www.matchroomboxing.com/events/miller-vs-yoka/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mbc-2026-12-24-jake-paul-vs-cedric-doumbe@jk-0087.github.io
-DTSTAMP:20261208T115118Z
-LAST-MODIFIED:20261208T115118Z
-SEQUENCE:2
-DTSTART:20261224T140000Z
-DTEND:20261224T190000Z
+DTSTAMP:20261218T081947Z
+LAST-MODIFIED:20261218T081947Z
+SEQUENCE:3
+DTSTART:20261224T190000Z
+DTEND:20261225T000000Z
 SUMMARY:Jake Paul vs Cédric Doumbé
 LOCATION:Coca-Cola Arena
 DESCRIPTION:Status\nOfficial\n\nPromotion\nMost Valuable Promotions\n\nCity
  \nDubai\n\nCountry\nUnited Arab Emirates\n\nTitles\nEight-round profession
- al cruiserweight bout\; non-title\nWBO\, WBA and WBC super welterweight wo
- rld title rematch: Chantelle Cameron vs Mikaela Mayer\n\nAustralia\nFoxtel
-  Main Event PPV / DAZN PPV\n\nMain Card Start (Sydney)\n1:00 AM AEDT\, Fri
-  25 Dec 2026 (Confirmed)\n\nVenue Local Start\n6:00 PM +04\, Thu 24 Dec 20
- 26 (Confirmed)\n\nEstimated Finish\n6:00 AM AEDT\, Fri 25 Dec 2026 (Estima
- ted)\n\nRing Walk\nTBA\n\nMain Card Bouts\nJake Paul vs Cédric Doumbé\nC
- hantelle Cameron vs Mikaela Mayer\nAlistair Overeem vs Jimi Manuwa\nJahmal
-  Harvey vs Craig Morgan\n\nOfficial / Schedule Source\nhttps://www.mostval
- uablepromotions.com/event/paul-vs-doumbe/\n\nVerified\n08 Dec 2026\, 10:51
+ al cruiserweight bout\; non-title\nWBO\, WBA and The Ring super welterweig
+ ht world titles: Chantelle Cameron vs Mikaela Mayer\nWBO\, IBF and The Rin
+ g middleweight world titles: Tammara Thibeault vs Melinda Watpool\n\nAustr
+ alia\nMain Event PPV on Foxtel and Kayo Sports / DAZN PPV\n\nMain Card Sta
+ rt (Sydney)\n6:00 AM AEDT\, Fri 25 Dec 2026 (Confirmed)\n\nVenue Local Sta
+ rt\n11:00 PM +04\, Thu 24 Dec 2026 (Confirmed)\n\nEstimated Finish\n11:00 
+ AM AEDT\, Fri 25 Dec 2026 (Estimated)\n\nRing Walk\nTBA\n\nMain Card Bouts
+ \nJake Paul vs Cédric Doumbé\nChantelle Cameron vs Mikaela Mayer\nAlista
+ ir Overeem vs Errol Zimmerman\nTammara Thibeault vs Melinda Watpool\nJahma
+ l Harvey vs Craig Morgan\n\nOfficial / Schedule Source\nhttps://www.mostva
+ luablepromotions.com/event/paul-vs-doumbe/\n\nVerified\n18 Dec 2026\, 7:19
   PM AEDT
 URL:https://www.mostvaluablepromotions.com/event/paul-vs-doumbe/
 STATUS:CONFIRMED
@@ -966,22 +971,23 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mbc-2027-01-30-daniel-dubois-vs-joseph-parker@jk-0087.github.io
-DTSTAMP:20261125T234535Z
-LAST-MODIFIED:20261125T234535Z
-SEQUENCE:1
-DTSTART:20270130T190000Z
-DTEND:20270131T000000Z
+DTSTAMP:20261218T081947Z
+LAST-MODIFIED:20261218T081947Z
+SEQUENCE:2
+DTSTART:20270130T180000Z
+DTEND:20270130T230000Z
 SUMMARY:Daniel Dubois vs Joseph Parker
 LOCATION:Co-op Live
 DESCRIPTION:Status\nOfficial\n\nPromotion\nQueensberry Promotions\n\nCity\n
  Manchester\n\nCountry\nUnited Kingdom\n\nTitles\nWBO heavyweight world cha
- mpionship\n\nAustralia\nDAZN\n\nMain Card Start (Sydney)\n6:00 AM AEDT\, S
- un 31 Jan 2027 (Estimated)\n\nVenue Local Start\n7:00 PM GMT\, Sat 30 Jan 
- 2027 (Estimated)\n\nEstimated Finish\n11:00 AM AEDT\, Sun 31 Jan 2027 (Est
- imated)\n\nRing Walk\nTBA\n\nMain Card Bouts\nDaniel Dubois vs Joseph Park
- er\nUndercard TBA\n\nOfficial / Schedule Source\nhttps://queensberry.co.uk
- /pages/daniel-dubois-vs-joseph-parker-new-years-retribution\n\nVerified\n2
- 6 Nov 2026\, 10:45 AM AEDT
+ mpionship\n\nAustralia\nMain Event PPV on Foxtel and Kayo Sports\n\nMain C
+ ard Start (Sydney)\n5:00 AM AEDT\, Sun 31 Jan 2027 (Confirmed)\n\nVenue Lo
+ cal Start\n6:00 PM GMT\, Sat 30 Jan 2027 (Confirmed)\n\nEstimated Finish\n
+ 10:00 AM AEDT\, Sun 31 Jan 2027 (Estimated)\n\nRing Walk\nTBA\n\nMain Card
+  Bouts\nDaniel Dubois vs Joseph Parker\nLewis Edmondson vs Bradley Rea\nLo
+ uie O'Doherty vs Michael Gomez Jr\n\nOfficial / Schedule Source\nhttps://q
+ ueensberry.co.uk/pages/daniel-dubois-vs-joseph-parker-new-years-retributio
+ n\n\nVerified\n18 Dec 2026\, 7:19 PM AEDT
 URL:https://queensberry.co.uk/pages/daniel-dubois-vs-joseph-parker-new-year
  s-retribution
 STATUS:CONFIRMED
@@ -989,22 +995,28 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mbc-2027-02-06-moses-itauma-vs-arslanbek-makhmudov@jk-0087.github.io
-DTSTAMP:20261218T050314Z
-LAST-MODIFIED:20261218T050314Z
-SEQUENCE:1
+DTSTAMP:20261218T081947Z
+LAST-MODIFIED:20261218T081947Z
+SEQUENCE:2
 DTSTART:20270206T190000Z
 DTEND:20270207T000000Z
 SUMMARY:Moses Itauma vs Arslanbek Makhmudov
 LOCATION:The O2
 DESCRIPTION:Status\nOfficial\n\nPromotion\nQueensberry Promotions\n\nCity\n
  London\n\nCountry\nUnited Kingdom\n\nTitles\nHeavyweight bout\; no title a
- nnounced\n\nAustralia\nDAZN\n\nMain Card Start (Sydney)\n6:00 AM AEDT\, Su
- n 7 Feb 2027 (Estimated)\n\nVenue Local Start\n7:00 PM GMT\, Sat 6 Feb 202
- 7 (Estimated)\n\nEstimated Finish\n11:00 AM AEDT\, Sun 7 Feb 2027 (Estimat
- ed)\n\nRing Walk\nTBA\n\nMain Card Bouts\nMoses Itauma vs Arslanbek Makhmu
- dov\nUndercard TBA\n\nOfficial / Schedule Source\nhttps://queensberry.co.u
- k/pages/moses-vs-makhmudov-magnificent-7\n\nVerified\n18 Dec 2026\, 4:03 P
- M AEDT
+ nnounced\nIBO super featherweight title: Jono Carroll vs Royston Barney-Sm
+ ith\nBritish and Commonwealth welterweight titles: Constantin Ursu vs Ben 
+ Crocker\nBritish and Commonwealth super flyweight titles: Tony Curtis Jr v
+ s Matt McHale\nBritish and Commonwealth bantamweight titles: Harvey Smith 
+ vs Quaise Khademi\n\nAustralia\nDAZN\n\nMain Card Start (Sydney)\n6:00 AM 
+ AEDT\, Sun 7 Feb 2027 (Estimated)\n\nVenue Local Start\n7:00 PM GMT\, Sat 
+ 6 Feb 2027 (Estimated)\n\nEstimated Finish\n11:00 AM AEDT\, Sun 7 Feb 2027
+  (Estimated)\n\nRing Walk\nTBA\n\nMain Card Bouts\nMoses Itauma vs Arslanb
+ ek Makhmudov\nJono Carroll vs Royston Barney-Smith\nHamzah Sheeraz vs Shak
+ iel Thompson\nConstantin Ursu vs Ben Crocker\nArbnor Jashari vs Sonny Hard
+ y\nTony Curtis Jr vs Matt McHale\nHarvey Smith vs Quaise Khademi\n\nOffici
+ al / Schedule Source\nhttps://queensberry.co.uk/pages/moses-vs-makhmudov-m
+ agnificent-7\n\nVerified\n18 Dec 2026\, 7:19 PM AEDT
 URL:https://queensberry.co.uk/pages/moses-vs-makhmudov-magnificent-7
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT

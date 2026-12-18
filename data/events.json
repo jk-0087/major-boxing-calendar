@@ -2544,7 +2544,7 @@
   },
   {
     "uid": "mbc-2026-12-19-cacace-ball@jk-0087.github.io",
-    "sequence": 1,
+    "sequence": 2,
     "status": "Official",
     "title": "Anthony Cacace vs Nick Ball",
     "fighters": {
@@ -2560,8 +2560,8 @@
       "confidence": "estimated"
     },
     "ring_walk": {
-      "value": null,
-      "confidence": "tba"
+      "value": "2026-12-19T22:30:00+00:00",
+      "confidence": "estimated"
     },
     "venue": {
       "name": "The O2 Belfast",
@@ -2580,18 +2580,31 @@
     },
     "main_card": [
       "Anthony Cacace vs Nick Ball",
-      "Undercard TBA"
+      "Lewis Crocker vs Owen Cooper",
+      "Adam Olaniyan vs Olexandr Streltsov",
+      "Steven Cairns vs Josh Blenkiron",
+      "Henry Turner vs Tyrone McKenna"
     ],
     "sources": [
       {
         "url": "https://queensberry.co.uk/pages/anthony-cacace-vs-nick-ball-weight-for-it",
         "publisher": "Queensberry Promotions",
-        "checked_at": "2026-10-16T11:37:27+11:00"
+        "checked_at": "2026-12-18T08:19:47+00:00"
       },
       {
         "url": "https://theo2belfast.com/events/cacace-v-ball",
         "publisher": "The O2 Belfast",
         "checked_at": "2026-10-16T11:37:27+11:00"
+      },
+      {
+        "publisher": "The Irish News",
+        "url": "https://www.irishnews.com/sport/boxing/how-to-watch-anthony-cacace-v-nick-ball-tv-and-live-stream-ring-walk-times-undercard-info-and-betting-odds-SD5QGDWT3VFQTJQVRZQ6BSZX44/",
+        "checked_at": "2026-12-18T08:19:47+00:00"
+      },
+      {
+        "publisher": "FIGHT.TV",
+        "url": "https://www.fight.tv/post/cacace-vs-ball-card-start-time-how-to-watch-dazn",
+        "checked_at": "2026-12-18T08:19:47+00:00"
       }
     ],
     "history": [
@@ -2602,6 +2615,13 @@
           "Approved from Queensberry staging with venue confirmed by The O2 Belfast",
           "Main-card start estimated pending official DAZN broadcast time"
         ]
+      },
+      {
+        "date": "2026-12-18",
+        "changes": [
+          "Added Belfast supporting bouts and estimated ring walk; broadcast start remains estimated"
+        ],
+        "version": 2
       }
     ]
   },
@@ -2927,8 +2947,8 @@
       "confidence": "estimated"
     },
     "ring_walk": {
-      "value": null,
-      "confidence": "tba"
+      "value": "2026-12-19T20:00:00-08:00",
+      "confidence": "estimated"
     },
     "venue": {
       "name": "Chase Center",
@@ -2947,7 +2967,7 @@
       "WBC interim middleweight world title: Jesus Ramos vs Francis Hogan"
     ],
     "broadcast": {
-      "australia": "DAZN PPV (Australian availability unconfirmed)"
+      "australia": "Main Event PPV on Foxtel and Kayo Sports"
     },
     "main_card": [
       "Devin Haney vs Liam Paro",
@@ -2959,7 +2979,7 @@
       {
         "url": "https://toprank.com/events/haney-vs-paro",
         "publisher": "Top Rank",
-        "checked_at": "2026-12-08T22:51:18+11:00"
+        "checked_at": "2026-12-18T08:19:47+00:00"
       },
       {
         "url": "https://www.ringmagazine.com/events/4ZotPZfi94SjMQW7xcVTvM",
@@ -2980,10 +3000,25 @@
         "url": "https://toprank.com/news/devin-haney-liam-paro-welterweight-unification-battle-confirmed-for-dec-19-at-chase-center-in-san-francisco",
         "publisher": "Top Rank",
         "checked_at": "2026-12-08T22:51:18+11:00"
+      },
+      {
+        "publisher": "Main Event",
+        "url": "https://www.mainevent.com.au/main-event/home.html",
+        "checked_at": "2026-12-18T08:19:47+00:00"
+      },
+      {
+        "publisher": "Fox Sports Australia",
+        "url": "https://www.foxsports.com.au/en-AU/news/boxing/liam-paro-vs-devin-haney-full-card-australian-start-time-how-to-watch-live-stream/qs5dga5vk72018dxbchd00ycx",
+        "checked_at": "2026-12-18T08:19:47+00:00"
+      },
+      {
+        "publisher": "DAZN",
+        "url": "https://www.dazn.com/en-CA/help/articles/41430971527453-devin-haney-vs-liam-paro-ppv-faqs",
+        "checked_at": "2026-12-18T08:19:47+00:00"
       }
     ],
     "uid": "mbc-2026-12-19-devin-haney-vs-liam-paro@jk-0087.github.io",
-    "sequence": 3,
+    "sequence": 4,
     "history": [
       {
         "date": "2026-11-04",
@@ -3005,6 +3040,13 @@
           "Replaced provisional status and reported venue with Top Rank confirmation; verified 17:00 PST PPV main-card start, promoters, titles and four broadcast bouts; Australian PPV availability remains unconfirmed"
         ],
         "version": 3
+      },
+      {
+        "date": "2026-12-18",
+        "changes": [
+          "Confirmed Australian Main Event coverage and added estimated ring walk separately from the PPV start"
+        ],
+        "version": 4
       }
     ]
   },
@@ -3016,11 +3058,11 @@
       "blue": "Cédric Doumbé"
     },
     "main_card_start": {
-      "value": "2026-12-24T18:00:00+04:00",
+      "value": "2026-12-24T23:00:00+04:00",
       "confidence": "confirmed"
     },
     "end": {
-      "value": "2026-12-24T23:00:00+04:00",
+      "value": "2026-12-25T04:00:00+04:00",
       "confidence": "estimated"
     },
     "ring_walk": {
@@ -3038,22 +3080,24 @@
     ],
     "titles": [
       "Eight-round professional cruiserweight bout; non-title",
-      "WBO, WBA and WBC super welterweight world title rematch: Chantelle Cameron vs Mikaela Mayer"
+      "WBO, WBA and The Ring super welterweight world titles: Chantelle Cameron vs Mikaela Mayer",
+      "WBO, IBF and The Ring middleweight world titles: Tammara Thibeault vs Melinda Watpool"
     ],
     "broadcast": {
-      "australia": "Foxtel Main Event PPV / DAZN PPV"
+      "australia": "Main Event PPV on Foxtel and Kayo Sports / DAZN PPV"
     },
     "main_card": [
       "Jake Paul vs Cédric Doumbé",
       "Chantelle Cameron vs Mikaela Mayer",
-      "Alistair Overeem vs Jimi Manuwa",
+      "Alistair Overeem vs Errol Zimmerman",
+      "Tammara Thibeault vs Melinda Watpool",
       "Jahmal Harvey vs Craig Morgan"
     ],
     "sources": [
       {
         "url": "https://www.mostvaluablepromotions.com/event/paul-vs-doumbe/",
         "publisher": "Most Valuable Promotions",
-        "checked_at": "2026-12-08T22:51:18+11:00"
+        "checked_at": "2026-12-18T08:19:47+00:00"
       },
       {
         "url": "https://www.mostvaluablepromotions.com/jake-paul-vs-cedric-doumbe-dubai-christmas-eve/",
@@ -3066,18 +3110,43 @@
         "checked_at": "2026-11-04T21:11:58+11:00"
       },
       {
-        "url": "https://www.mostvaluablepromotions.com/jake-paul-vs-cedric-doumbe-prime-video-dazn-pay-per-view/",
         "publisher": "Most Valuable Promotions",
-        "checked_at": "2026-12-08T22:51:18+11:00"
+        "url": "https://www.mostvaluablepromotions.com/jake-paul-vs-cedric-doumbe-prime-video-dazn-pay-per-view/",
+        "checked_at": "2026-12-18T08:19:47+00:00"
       },
       {
         "url": "https://www.mostvaluablepromotions.com/chantelle-cameron-vs-mikaela-mayer-2-co-main-event-paul-vs-doumbe-dubai/",
         "publisher": "Most Valuable Promotions",
         "checked_at": "2026-12-08T22:51:18+11:00"
+      },
+      {
+        "publisher": "Main Event",
+        "url": "https://www.mainevent.com.au/main-event/home.html",
+        "checked_at": "2026-12-18T08:19:47+00:00"
+      },
+      {
+        "publisher": "Foxtel",
+        "url": "https://www.foxtel.com.au/watch/main-event.html",
+        "checked_at": "2026-12-18T08:19:47+00:00"
+      },
+      {
+        "publisher": "Most Valuable Promotions",
+        "url": "https://www.mostvaluablepromotions.com/two-dutch-kickboxing-icons-meet-as-netherlands-errol-zimmerman-replaces-jimi-manuwa-against-alistair-overeem-on-most-valuable-promotions-jake-paul-vs-cedric-doumbe-christmas-eve-car/",
+        "checked_at": "2026-12-18T08:19:47+00:00"
+      },
+      {
+        "publisher": "Most Valuable Promotions",
+        "url": "https://www.mostvaluablepromotions.com/chantelle-cameron-vacates-wbc-title-cameron-mayer-rematch-three-minute-rounds/",
+        "checked_at": "2026-12-18T08:19:47+00:00"
+      },
+      {
+        "publisher": "Most Valuable Promotions",
+        "url": "https://www.mostvaluablepromotions.com/paul-vs-doumbe-dubai-four-world-title-fights-10-new-bouts/",
+        "checked_at": "2026-12-18T08:19:47+00:00"
       }
     ],
     "uid": "mbc-2026-12-24-jake-paul-vs-cedric-doumbe@jk-0087.github.io",
-    "sequence": 2,
+    "sequence": 3,
     "history": [
       {
         "date": "2026-11-04",
@@ -3092,6 +3161,13 @@
           "Confirmed Australian PPV distribution through Foxtel Main Event and DAZN; added announced supporting bouts and Cameron vs Mayer unified title rematch"
         ],
         "version": 2
+      },
+      {
+        "date": "2026-12-18",
+        "changes": [
+          "Corrected main card to 2pm ET (6am AEDT), updated Australian coverage, replacement opponent and two title bouts"
+        ],
+        "version": 3
       }
     ]
   },
@@ -3261,7 +3337,8 @@
       "Legacy Rise Sports"
     ],
     "titles": [
-      "Heavyweight bout; no title announced"
+      "12-round heavyweight bout; no title announced",
+      "WBO Global super flyweight title: Theo Allotey vs Charlie Edwards"
     ],
     "broadcast": {
       "australia": "DAZN"
@@ -3271,14 +3348,14 @@
       "Theo Allotey vs Charlie Edwards",
       "Samuel Takyi vs Reece Bellotti",
       "Jonathan Tetteh vs Elvis Ahorgah",
-      "Odel Kamara vs Opponent TBA",
-      "Divine Omojor vs Opponent TBA"
+      "Odel Kamara vs Ally Mbukwa",
+      "Divine Omojor vs Ignatius Onyango"
     ],
     "sources": [
       {
         "url": "https://www.matchroomboxing.com/events/miller-vs-yoka/",
         "publisher": "Matchroom Boxing",
-        "checked_at": "2026-12-08T22:51:18+11:00"
+        "checked_at": "2026-12-18T08:19:47+00:00"
       },
       {
         "url": "https://www.matchroomboxing.com/news/big-baby-miller-faces-tony-yoka-in-accra-on-december-20/",
@@ -3289,10 +3366,25 @@
         "url": "https://www.ringmagazine.com/events/6huxdqlfsQPpdz3uosby45",
         "publisher": "The Ring",
         "checked_at": "2026-11-12T21:30:10+11:00"
+      },
+      {
+        "publisher": "Matchroom Boxing",
+        "url": "https://www.matchroomboxing.com/news/theo-allotey-faces-former-world-champion-charlie-edwards-as-two-major-fights-are-added-to-ghana-show-live-on-dazn/",
+        "checked_at": "2026-12-18T08:19:47+00:00"
+      },
+      {
+        "publisher": "FIGHTMAG",
+        "url": "https://schedule.fightmag.com/events/jarrell-miller-vs-tony-yoka/",
+        "checked_at": "2026-12-18T08:19:47+00:00"
+      },
+      {
+        "publisher": "FightStarts",
+        "url": "https://fightstarts.com/events/jarrell-miller-vs-tony-yoka",
+        "checked_at": "2026-12-18T08:19:47+00:00"
       }
     ],
     "uid": "mbc-2026-12-20-jarrell-miller-vs-tony-yoka@jk-0087.github.io",
-    "sequence": 2,
+    "sequence": 3,
     "history": [
       {
         "date": "2026-11-12",
@@ -3307,6 +3399,13 @@
           "Added supporting bouts from the official Matchroom event card; broadcast time remains estimated"
         ],
         "version": 2
+      },
+      {
+        "date": "2026-12-18",
+        "changes": [
+          "Added reported opponents for Kamara and Omojor and confirmed Allotey vs Edwards title"
+        ],
+        "version": 3
       }
     ]
   },
@@ -3448,11 +3547,11 @@
       "blue": "Joseph Parker"
     },
     "main_card_start": {
-      "value": "2027-01-30T19:00:00+00:00",
-      "confidence": "estimated"
+      "value": "2027-01-30T18:00:00+00:00",
+      "confidence": "confirmed"
     },
     "end": {
-      "value": "2027-01-31T00:00:00+00:00",
+      "value": "2027-01-30T23:00:00+00:00",
       "confidence": "estimated"
     },
     "ring_walk": {
@@ -3472,21 +3571,37 @@
       "WBO heavyweight world championship"
     ],
     "broadcast": {
-      "australia": "DAZN"
+      "australia": "Main Event PPV on Foxtel and Kayo Sports"
     },
     "main_card": [
       "Daniel Dubois vs Joseph Parker",
-      "Undercard TBA"
+      "Lewis Edmondson vs Bradley Rea",
+      "Louie O'Doherty vs Michael Gomez Jr"
     ],
     "sources": [
       {
         "url": "https://queensberry.co.uk/pages/daniel-dubois-vs-joseph-parker-new-years-retribution",
         "publisher": "Queensberry Promotions",
-        "checked_at": "2026-11-26T10:45:35+11:00"
+        "checked_at": "2026-12-18T08:19:47+00:00"
+      },
+      {
+        "publisher": "Main Event",
+        "url": "https://www.mainevent.com.au/main-event/home.html",
+        "checked_at": "2026-12-18T08:19:47+00:00"
+      },
+      {
+        "publisher": "Foxtel",
+        "url": "https://www.foxtel.com.au/watch/main-event.html",
+        "checked_at": "2026-12-18T08:19:47+00:00"
+      },
+      {
+        "publisher": "Queensberry Promotions",
+        "url": "https://queensberry.co.uk/blogs/queensberry-promotions-blog/dubois-and-parker-clash-in-new-year-s-retribution-live-on-dazn",
+        "checked_at": "2026-12-18T08:19:47+00:00"
       }
     ],
     "uid": "mbc-2027-01-30-daniel-dubois-vs-joseph-parker@jk-0087.github.io",
-    "sequence": 1,
+    "sequence": 2,
     "history": [
       {
         "date": "2026-11-25",
@@ -3494,6 +3609,13 @@
           "Approved Queensberry world title main event with venue and DAZN confirmed; main-card broadcast start and finish estimated pending official times"
         ],
         "version": 1
+      },
+      {
+        "date": "2026-12-18",
+        "changes": [
+          "Confirmed Australian PPV at 5am AEDT and added two Queensberry supporting bouts"
+        ],
+        "version": 2
       }
     ]
   },
@@ -3526,24 +3648,43 @@
       "Queensberry Promotions"
     ],
     "titles": [
-      "Heavyweight bout; no title announced"
+      "Heavyweight bout; no title announced",
+      "IBO super featherweight title: Jono Carroll vs Royston Barney-Smith",
+      "British and Commonwealth welterweight titles: Constantin Ursu vs Ben Crocker",
+      "British and Commonwealth super flyweight titles: Tony Curtis Jr vs Matt McHale",
+      "British and Commonwealth bantamweight titles: Harvey Smith vs Quaise Khademi"
     ],
     "broadcast": {
       "australia": "DAZN"
     },
     "main_card": [
       "Moses Itauma vs Arslanbek Makhmudov",
-      "Undercard TBA"
+      "Jono Carroll vs Royston Barney-Smith",
+      "Hamzah Sheeraz vs Shakiel Thompson",
+      "Constantin Ursu vs Ben Crocker",
+      "Arbnor Jashari vs Sonny Hardy",
+      "Tony Curtis Jr vs Matt McHale",
+      "Harvey Smith vs Quaise Khademi"
     ],
     "sources": [
       {
         "url": "https://queensberry.co.uk/pages/moses-vs-makhmudov-magnificent-7",
         "publisher": "Queensberry Promotions",
-        "checked_at": "2026-12-18T05:03:14+00:00"
+        "checked_at": "2026-12-18T08:19:47+00:00"
+      },
+      {
+        "publisher": "FIGHTMAG",
+        "url": "https://www.fightmag.com/itauma-vs-makhmudov-full-undercard-confirmed/",
+        "checked_at": "2026-12-18T08:19:47+00:00"
+      },
+      {
+        "publisher": "BoxingScene",
+        "url": "https://www.boxingscene.com/articles/hamzah-sheeraz-set-to-fight-shakiel-thompson-on-itauma-makhmudov-undercard",
+        "checked_at": "2026-12-18T08:19:47+00:00"
       }
     ],
     "uid": "mbc-2027-02-06-moses-itauma-vs-arslanbek-makhmudov@jk-0087.github.io",
-    "sequence": 1,
+    "sequence": 2,
     "history": [
       {
         "date": "2026-12-18",
@@ -3551,6 +3692,13 @@
           "Approved announced main event; main-card broadcast start and finish estimated pending official times"
         ],
         "version": 1
+      },
+      {
+        "date": "2026-12-18",
+        "changes": [
+          "Added six announced supporting fights and their titles"
+        ],
+        "version": 2
       }
     ]
   },
