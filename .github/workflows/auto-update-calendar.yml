@@ -15,6 +15,9 @@ concurrency:
 
 jobs:
   update:
+    if: github.ref == 'refs/heads/main'
+    outputs:
+      changed: ${{ steps.pages.outputs.changed }}
     runs-on: ubuntu-latest
     timeout-minutes: 20
     permissions:
@@ -75,9 +78,11 @@ jobs:
           git commit -m "Automatically update boxing discovery results"
           git push
       - uses: ./.github/actions/prepare-pages
+        id: pages
 
   publish:
     needs: update
+    if: needs.update.outputs.changed == 'true'
     permissions:
       contents: read
       pages: write

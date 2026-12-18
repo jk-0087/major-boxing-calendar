@@ -11,5 +11,6 @@ runs:
         cache-dependency-path: |
           requirements.txt
           requirements-dev.txt
+          requirements-lock.txt
     - shell: bash
-      run: python -m pip install -r requirements.txt -r requirements-dev.txt
+      run: python -m pip install -c requirements-lock.txt -r requirements.txt -r requirements-dev.txt

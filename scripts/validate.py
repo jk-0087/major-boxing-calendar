@@ -4,6 +4,7 @@ from __future__ import annotations
 import argparse
 import json
 import subprocess
+import sys
 from copy import deepcopy
 from datetime import date, datetime
 from pathlib import Path
@@ -11,6 +12,8 @@ from urllib.parse import urlsplit
 from zoneinfo import ZoneInfo, ZoneInfoNotFoundError
 
 ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT))
+from scripts.models import is_promotional
 
 
 def nonempty_string(value: object) -> bool:
@@ -134,7 +137,7 @@ def validate_staged_events(
 
         if proposal["card_role"] != "main_event":
             staged_errors.append(f"{prefix}: only main events may be staged")
-        if " vs " not in proposal["title"]:
+        if " vs " not in proposal["title"] or is_promotional(proposal["title"], proposal["source"]):
             staged_errors.append(f"{prefix}: title must identify a main-event matchup")
         try:
             date.fromisoformat(proposal["date"])

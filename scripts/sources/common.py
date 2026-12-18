@@ -57,6 +57,10 @@ class OfficialSourceError(RuntimeError):
     pass
 
 
+class EmptySchedule(OfficialSourceError):
+    """The promoter explicitly states no upcoming cards are listed."""
+
+
 def _clean(value: str) -> str:
     return " ".join(value.strip(" -–—:;,.\t\n").split())
 

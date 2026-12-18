@@ -9,7 +9,9 @@ import requests
 from bs4 import BeautifulSoup
 from dateutil import parser as date_parser
 
-from scripts.models import DiscoveredEvent
+from scripts.models import DiscoveredEvent, is_promotional
+from scripts.sources.common import EmptySchedule
+from scripts.sources.goldenboy import parse_goldenboy_schedule
 from scripts.sources import http
 from scripts.sources.common import (
     SourceSpec, OfficialSourceError, FIGHT_RE, _clean, _clean_fighter,
@@ -53,6 +55,8 @@ def select_main_events(
     grouped_cards: dict[tuple[str, date], list[DiscoveredEvent]] = {}
     listing_url = spec.url.rstrip("/")
     for event in events:
+        if is_promotional(event.title, event.source_url):
+            continue
         # Individual bout previews do not establish a card's headline bout.
         if spec.name == "Zuffa Boxing" and "preview" in urlsplit(event.source_url).path.casefold():
             continue
@@ -102,6 +106,10 @@ def select_main_events(
 
 def parse_official_schedule(html: str, spec: SourceSpec, today: date) -> list[DiscoveredEvent]:
     soup = BeautifulSoup(html, "html.parser")
+    if spec.name == "Golden Boy":
+        cards = parse_goldenboy_schedule(soup, spec, today)
+        if cards:
+            return select_main_events(cards, spec)
     if spec.name == "BOXXER":
         return parse_boxxer_schedule(soup, spec, today)
     if spec.name == "Premier Boxing Champions" and soup.select_one(".pbc-schedule__fight-inner"):
@@ -330,6 +338,21 @@ def fetch_official_events(spec: SourceSpec, today: date | None = None) -> list[D
         events = fetch_no_limit_events(response.text, spec, today, headers)
     else:
         events = parse_official_schedule(response.text, spec, today)
+    if not events and spec.name == "BOXXER" and "/buy-tickets/" in response.text:
+        try:
+            response = http.get(urljoin(spec.url, "/buy-tickets/"), headers=headers)
+        except requests.RequestException as exc:
+            raise OfficialSourceError(f"Unable to fetch BOXXER tickets: {exc}") from exc
+        if response.status_code != 200:
+            raise OfficialSourceError(f"BOXXER tickets returned HTTP {response.status_code}")
+        events = parse_official_schedule(response.text, spec, today)
     if not events:
+        marker = {
+            "BOXXER": "more event announcements coming soon",
+            "Premier Boxing Champions": "new fight schedule coming soon",
+            "No Limit Boxing": "more no limit boxing announcements soon",
+        }.get(spec.name)
+        if marker and marker in BeautifulSoup(response.text, "html.parser").get_text(" ", strip=True).casefold():
+            raise EmptySchedule(marker)
         raise OfficialSourceError(f"Safety stop: {spec.name} parsed 0 schedule entries")
     return events

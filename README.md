@@ -1,6 +1,6 @@
 # Major Boxing Calendar
 
-The live source of truth is `data/events.json`. Every six hours, GitHub Actions checks trusted boxing schedules.
+The live source of truth is `data/events.json`. GitHub Actions schedules discovery every six hours; actual execution can be delayed.
 
 [Website](https://jk-0087.github.io/major-boxing-calendar/) · [Subscription feed](https://jk-0087.github.io/major-boxing-calendar/major-boxing-calendar.ics)
 
@@ -44,16 +44,28 @@ Ring main events at flyweight (112 lb) or lighter are excluded. Super flyweight/
 
 `.github/workflows/auto-update-calendar.yml` runs every six hours and can also be run manually from GitHub Actions.
 
-Both build and discovery workflows validate, generate, test, commit safe output changes, and upload only `index.html` and `major-boxing-calendar.ics` for the shared `deploy-pages.yml` workflow. Deployment does not depend on a bot commit triggering another build. Builds and scheduled updates share a writer queue to prevent competing commits and deployments. If a push fails, deployment stops rather than publishing uncommitted results.
+Pull requests run validation, generation and tests without write or deployment permissions. On main, builds validate against the pre-push revision, including multi-commit pushes. Staging-only pushes validate and test but skip regeneration and publication. Scheduled discovery still generates the site so completed cards expire even without data changes.
+
+Builds and scheduled discovery share a writer queue. After a successful commit step, they compare both generated files with the live site. Identical outputs skip packaging and deployment. A difference or unreachable live site triggers the shared Pages deployment, so a failed publication can recover on the next run. Only `index.html` and `major-boxing-calendar.ics` are public.
 
 One-time rollout: after these workflows are on `main`, set **Settings → Pages → Build and deployment → Source → GitHub Actions**, then run **Build and Publish Calendar**. Keep the existing branch-based publishing setting until the new workflows have been pushed. The site and subscription URLs do not change. See [GitHub's custom Pages workflow documentation](https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages).
 
-Source-health history is cached separately from the calendar data; it never changes event verification timestamps or revision numbers. Cache eviction resets historical streaks, but does not affect discovery safety. Each run's report is retained for 14 days. Source adapters reuse connections within each worker and retry only bounded transient failures; HTTP 403 is not retried. PBC, BOXXER and Zuffa have dedicated parsers, with shared parsing primitives kept independent of the adapter registry.
+Discovery reports distinguish `healthy`, explicitly `empty`, `blocked` (including network failures) and `parser_error` (including unexplained zero or suspiciously low results). Empty schedules retain future proposals and reset failure streaks. Three consecutive failed checks or a gap over 12 hours produce GitHub Actions warning annotations and a summary alert, not an email or issue. Source health is cached outside event data. Cache eviction resets streaks. Reports are retained for 14 days.
+
+Golden Boy supports featured and split-heading cards. For listing-only cards the URL fragment identifies the proposal, not a separate page. BOXXER checks its ticket page when the homepage has no cards. Promotional videos, weigh-ins, interviews and press conferences are rejected before matching and during staging validation.
+
+## Approved card review
+
+The independent read-only `Review approved cards` workflow runs daily at 20:43 UTC. It checks each upcoming card's primary source weekly, then daily from seven days before the start (Sydney calendar days). Completed and cancelled cards are excluded. Only allowlisted HTTPS hosts are fetched; redirects, unrecognised pages and missing fighter names require manual checks.
+
+The first check, a new revision or a cache reset establishes a baseline. Later checks compare relevant page excerpts for timing, broadcasters, venue, titles, bouts and possible postponement or cancellation. The 14-day `approved-card-review` artifact includes current fields and evidence; changes are leads, not verified facts. Failed checks preserve the previous evidence and retry on the next run. Review the original source before using `maintain.py update`. No approved details, timestamps or revisions are written by this workflow.
+
+For a local check, run `python -m scripts.verify_cards DIRECTORY` with an existing scratch directory outside the repo. It writes `approved-snapshots.json` and `card-review.json`. Reuse the directory to respect the check schedule.
 
 ## Local checks and discovery previews
 
 ```sh
-python -m pip install -r requirements.txt -r requirements-dev.txt
+python -m pip install -c requirements-lock.txt -r requirements.txt -r requirements-dev.txt
 python scripts/validate.py --previous-ref HEAD
 python -m pytest -q
 python scripts/generate.py

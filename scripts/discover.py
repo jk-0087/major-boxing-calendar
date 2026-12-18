@@ -17,7 +17,8 @@ from zoneinfo import ZoneInfo
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 
-from scripts.models import DiscoveredEvent
+from scripts.models import DiscoveredEvent, is_promotional
+from scripts.sources.common import EmptySchedule
 from scripts.generate import current_time
 from scripts.sources.matchroom import (
     MATCHROOM_EVENTS_URL,
@@ -114,9 +115,15 @@ def source_domain(url: str) -> str:
 
 def update_existing(event: dict, discovered: DiscoveredEvent, checked_at: str) -> list[str]:
     changes: list[str] = []
+    # Generic listings are useful leads, not replacements for card-specific evidence.
+    listing = discovered.source_url.partition("#")[0].rstrip("/")
+    if any(listing == spec.url.rstrip("/") for spec in OFFICIAL_SOURCES):
+        return changes
     publisher = source_publisher(discovered.source_url)
-    domain = discovered.source_url.split("/")[2]
-    source = next((x for x in event["sources"] if domain in x.get("url", "")), None)
+    domain = source_domain(discovered.source_url)
+    if any(x["url"] == discovered.source_url for x in event["sources"]):
+        return changes
+    source = next((x for x in event["sources"] if domain == source_domain(x["url"])), None)
     if source is None:
         event["sources"].append({"url": discovered.source_url, "publisher": publisher, "checked_at": checked_at})
         changes.append(f"Added {publisher} schedule source")
@@ -194,11 +201,20 @@ def discover_all() -> tuple[list[DiscoveredEvent], list[dict]]:
         name, url, fetch, error_type, error_label = job
         started = perf_counter()
         try:
-            items = fetch()
-            status = {"source": name, "url": url, "status": "ok", "events": len(items)}
+            items = [item for item in fetch() if item.card_role == "main_event"
+                     and not is_promotional(item.title, item.source_url)]
+            if not items:
+                raise error_type(f"Safety stop: {name} returned no usable main events")
+            status = {"source": name, "url": url, "status": "ok", "health": "healthy", "events": len(items)}
+        except EmptySchedule as exc:
+            items = []
+            status = {"source": name, "url": url, "status": "skipped", "health": "empty",
+                      "events": 0, "detail": str(exc)}
         except error_type as exc:
             items = []
-            status = {"source": name, "url": url, "status": "skipped", "error": str(exc)}
+            blocked = re.search(r"HTTP (?:401|403|429|5\d\d)|Unable to fetch", str(exc))
+            status = {"source": name, "url": url, "status": "skipped", "error": str(exc),
+                      "health": "blocked" if blocked else "parser_error"}
             print(f"{error_label}: {exc}", file=sys.stderr)
         status["duration_seconds"] = round(perf_counter() - started, 3)
         return items, status
@@ -240,6 +256,7 @@ def merge_staged_events(
             and current_count < max(1, (previous_count + 1) // 2)
         )
         if suspiciously_low:
+            status["health"] = "parser_error"
             status["proposal_policy"] = "preserved_previous_low_result"
             continue
         healthy_domains.add(domain)
@@ -285,9 +302,13 @@ def update_source_health(statuses: list[dict], previous: dict, checked_at: str) 
         failures = prior.get("consecutive_failures", 0)
         if type(failures) is not int or failures < 0:
             failures = 0
-        healthy = status["status"] == "ok" and not status.get("proposal_policy")
+        healthy = status.get("health") == "empty" or (
+            status["status"] == "ok" and not status.get("proposal_policy")
+        )
         status["last_success_at"] = checked_at if healthy else prior.get("last_success_at")
         status["consecutive_failures"] = 0 if healthy else failures + 1
+        if status["consecutive_failures"] >= 3:
+            status["alert"] = True
         state[status["url"]] = {
             "last_success_at": status["last_success_at"],
             "consecutive_failures": status["consecutive_failures"],
@@ -366,6 +387,14 @@ def run(apply: bool, report_path: str | None = None, health_state_path: str | No
             print(f"Ignoring invalid operational history: {exc}", file=sys.stderr)
             previous_health = {}
     health = update_source_health(statuses, previous_health, checked_at)
+    try:
+        previous_check = datetime.fromisoformat(previous_health.get("checked_at", ""))
+        gap = (now - previous_check).total_seconds() / 3600
+        if gap > 12:
+            report["gap_hours"] = round(gap, 1)
+    except (ValueError, TypeError):
+        pass  # First run or legacy cache.
+    health["checked_at"] = checked_at
     if apply:
         PROPOSALS_PATH.write_text(
             json.dumps(report["staged"], indent=2, ensure_ascii=False) + "\n",

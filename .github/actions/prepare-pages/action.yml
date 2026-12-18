@@ -1,14 +1,34 @@
 name: Prepare public calendar artifact
 description: Package only the public website and subscription feed for deployment
+outputs:
+  changed:
+    description: Whether the public site needs deployment
+    value: ${{ steps.compare.outputs.changed }}
 runs:
   using: composite
   steps:
+    - name: Compare generated files with the public deployment
+      id: compare
+      shell: bash
+      run: |
+        changed=false
+        for file in index.html major-boxing-calendar.ics; do
+          if ! curl --fail --silent --show-error --max-time 12 \
+            "https://jk-0087.github.io/major-boxing-calendar/$file" \
+            -o "$RUNNER_TEMP/live-$file" || ! cmp -s "$file" "$RUNNER_TEMP/live-$file"; then
+            changed=true
+            break
+          fi
+        done
+        echo "changed=$changed" >> "$GITHUB_OUTPUT"
     - name: Package public files
+      if: steps.compare.outputs.changed == 'true'
       shell: bash
       run: |
         mkdir -p "$RUNNER_TEMP/calendar-site"
         cp index.html major-boxing-calendar.ics "$RUNNER_TEMP/calendar-site/"
         touch "$RUNNER_TEMP/calendar-site/.nojekyll"
     - uses: actions/upload-pages-artifact@v4
+      if: steps.compare.outputs.changed == 'true'
       with:
         path: ${{ runner.temp }}/calendar-site

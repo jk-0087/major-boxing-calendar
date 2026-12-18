@@ -1,0 +1,18 @@
+name: Validate calendar changes
+on: pull_request
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+          persist-credentials: false
+      - uses: ./.github/actions/setup-calendar
+      # The first parent of GitHub's PR merge commit is the target branch.
+      - run: python scripts/validate.py --previous-ref HEAD^
+      - run: python scripts/generate.py
+      - run: python -m pytest -q
