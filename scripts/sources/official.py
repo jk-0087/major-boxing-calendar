@@ -19,7 +19,7 @@ from scripts.sources.common import (
 )
 from scripts.sources.boxxer import parse_boxxer_schedule
 from scripts.sources.pbc import parse_pbc_schedule
-from scripts.sources.zuffa import parse_zuffa_headlines
+from scripts.sources.zuffa import article_scope, is_editorial, parse_zuffa_headlines
 from scripts.sources.ring import fetch_ring_events
 
 
@@ -58,7 +58,7 @@ def select_main_events(
         if is_promotional(event.title, event.source_url):
             continue
         # Individual bout previews do not establish a card's headline bout.
-        if spec.name == "Zuffa Boxing" and "preview" in urlsplit(event.source_url).path.casefold():
+        if spec.name == "Zuffa Boxing" and is_editorial(event.source_url, event.title):
             continue
         # Structured schedule entries that only reference the listing URL can
         # represent distinct cards, so retain their title in the grouping key.
@@ -136,6 +136,8 @@ def parse_official_schedule(html: str, spec: SourceSpec, today: date) -> list[Di
             stack.extend(value for value in item.values() if isinstance(value, (dict, list)))
             if item.get("@type") not in {"Event", "SportsEvent"} or not item.get("startDate"):
                 continue
+            if spec.name == "Zuffa Boxing" and is_editorial(str(item.get("url", "")), str(item.get("name", ""))):
+                continue
             try:
                 event_date = date_parser.parse(str(item["startDate"])).date()
             except (ValueError, OverflowError):
@@ -157,8 +159,11 @@ def parse_official_schedule(html: str, spec: SourceSpec, today: date) -> list[Di
     # that mix schedules with news, merchandise, and historical content.
     for anchor in soup.select("a[href]"):
         href = urljoin(spec.url, anchor.get("href", ""))
-        if spec.name == "Zuffa Boxing" and "preview" in urlsplit(href).path.casefold():
-            continue
+        parent = anchor
+        if spec.name == "Zuffa Boxing":
+            parent = article_scope(anchor)
+            if is_editorial(href, parent.get_text(" ", strip=True)):
+                continue
         anchor_text = _clean(anchor.get_text(" ", strip=True))
         if not (
             FIGHT_RE.search(anchor_text)
@@ -167,8 +172,7 @@ def parse_official_schedule(html: str, spec: SourceSpec, today: date) -> list[Di
         ):
             continue
         candidates = [anchor_text]
-        parent = anchor
-        for _ in range(8):
+        for _ in range(1 if spec.name == "Zuffa Boxing" else 8):
             text = _clean(parent.get_text(" ", strip=True))
             event_date = _parse_date(text, today)
             if event_date and event_date >= today:

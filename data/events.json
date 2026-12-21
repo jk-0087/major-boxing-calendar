@@ -3851,5 +3851,72 @@
         "version": 1
       }
     ]
+  },
+  {
+    "status": "Reported; official announcement pending",
+    "title": "Naoya Inoue vs Bruce Carrington",
+    "fighters": {
+      "red": "Naoya Inoue",
+      "blue": "Bruce Carrington"
+    },
+    "main_card_start": {
+      "value": "2027-03-09T17:00:00+09:00",
+      "confidence": "estimated"
+    },
+    "end": {
+      "value": "2027-03-09T23:30:00+09:00",
+      "confidence": "estimated"
+    },
+    "ring_walk": {
+      "value": "2027-03-09T20:30:00+09:00",
+      "confidence": "estimated"
+    },
+    "venue": {
+      "name": "Tokyo Dome",
+      "city": "Tokyo",
+      "country": "Japan",
+      "timezone": "Asia/Tokyo"
+    },
+    "promotion": [
+      "TBA"
+    ],
+    "titles": [
+      "WBC featherweight world championship (12 rounds, reported)"
+    ],
+    "broadcast": {
+      "australia": "TBA (Netflix reported; Australian coverage unconfirmed)"
+    },
+    "main_card": [
+      "Naoya Inoue vs Bruce Carrington",
+      "Undercard TBA"
+    ],
+    "sources": [
+      {
+        "publisher": "The Ring",
+        "url": "https://www.ringmagazine.com/events/4cZurllt40fp6yftHqjkze",
+        "checked_at": "2026-12-21T10:42:42+00:00"
+      },
+      {
+        "publisher": "World Boxing Council",
+        "url": "https://wbcboxing.com/en/naoya-inoue-could-challenge-bruce-carrington-for-the-wbc-featherweight-championship/",
+        "checked_at": "2026-12-21T10:42:42+00:00"
+      },
+      {
+        "publisher": "Sporting News Japan",
+        "url": "https://www.sportingnews.com/jp/boxing/news/20261220-eddie-hearn-netflix-naoya-inoue-carrington-japan/7c0e74322b28fb9fd6c3244e",
+        "checked_at": "2026-12-21T10:42:42+00:00"
+      }
+    ],
+    "uid": "mbc-2027-03-09-naoya-inoue-vs-bruce-carrington@jk-0087.github.io",
+    "sequence": 1,
+    "history": [
+      {
+        "date": "2026-12-21",
+        "changes": [
+          "Approved reported Tokyo Dome main event; start, finish and ring walk estimated from The Ring schedule pending official confirmation"
+        ],
+        "version": 1
+      }
+    ]
   }
 ]

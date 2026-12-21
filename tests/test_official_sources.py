@@ -96,6 +96,45 @@ def test_pbc_fetch_uses_new_schedule_and_preserves_http_safety(mock_get):
         fetch_official_events(spec, date(2026, 10, 24))
 
 
+def test_zuffa_does_not_borrow_dates_from_neighbouring_stories():
+    spec = next(s for s in OFFICIAL_SOURCES if s.name == "Zuffa Boxing")
+    html = """
+    <div class="splide__list grid__content">
+      <div class="splide__slide"><div class="card__inner">
+        Martin Bakole at Copper Box Arena on February 27, 2027
+      </div></div>
+      <div class="splide__slide"><div class="card__inner">
+        12.12.2026 <a href="/news/live-results-scorecards-fury-vs-joshua">
+          Final Results &amp; Scorecards | Fury vs Joshua</a>
+      </div></div>
+      <div class="splide__slide"><div class="card__inner">
+        <a href="/news/undated">Alpha vs Bravo</a>
+      </div></div>
+      <article>December 11, 2026 <a href="/news/old">Charlie vs Delta</a></article>
+      <div class="card"><div class="card__inner">
+        <a href="/news/upcoming">Smith vs Jones</a> March 6, 2027
+      </div></div>
+    </div>
+    """
+    events = parse_official_schedule(html, spec, date(2026, 12, 21))
+    assert [(e.title, e.event_date) for e in events] == [("Smith vs Jones", date(2027, 3, 6))]
+
+
+@pytest.mark.parametrize("slug,label", [
+    ("live-results-scorecards-fury-vs-joshua", ""),
+    ("highlights-fury-vs-joshua", ""),
+    ("story", "Final Results &amp; Scorecards"),
+    ("story", "Year in Review"),
+    ("story", "Post-fight recap"),
+    ("story", "Retrospective"),
+])
+def test_zuffa_rejects_editorial_even_with_its_own_future_date(slug, label):
+    spec = next(s for s in OFFICIAL_SOURCES if s.name == "Zuffa Boxing")
+    html = f"""<article>February 27, 2027 {label}
+        <a href="/news/{slug}">Fury vs Joshua</a></article>"""
+    assert parse_official_schedule(html, spec, date(2026, 12, 21)) == []
+
+
 def test_zuffa_bout_preview_is_not_a_standalone_main_event():
     spec = next(source for source in OFFICIAL_SOURCES if source.name == "Zuffa Boxing")
     html = """

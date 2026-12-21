@@ -1114,4 +1114,27 @@ URL:https://www.matchroomboxing.com/events/boots-ennis-vs-kelly/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:mbc-2027-03-09-naoya-inoue-vs-bruce-carrington@jk-0087.github.io
+DTSTAMP:20261221T104242Z
+LAST-MODIFIED:20261221T104242Z
+SEQUENCE:1
+DTSTART:20270309T080000Z
+DTEND:20270309T143000Z
+SUMMARY:Naoya Inoue vs Bruce Carrington
+LOCATION:Tokyo Dome
+DESCRIPTION:Status\nReported\; official announcement pending\n\nPromotion\n
+ TBA\n\nCity\nTokyo\n\nCountry\nJapan\n\nTitles\nWBC featherweight world ch
+ ampionship (12 rounds\, reported)\n\nAustralia\nTBA (Netflix reported\; Au
+ stralian coverage unconfirmed)\n\nMain Card Start (Sydney)\n7:00 PM AEDT\,
+  Tue 9 Mar 2027 (Estimated)\n\nVenue Local Start\n5:00 PM JST\, Tue 9 Mar 
+ 2027 (Estimated)\n\nEstimated Finish\n1:30 AM AEDT\, Wed 10 Mar 2027 (Esti
+ mated)\n\nRing Walk\n10:30 PM AEDT\, Tue 9 Mar 2027 (Estimated)\n\nMain Ca
+ rd Bouts\nNaoya Inoue vs Bruce Carrington\nUndercard TBA\n\nOfficial / Sch
+ edule Source\nhttps://www.ringmagazine.com/events/4cZurllt40fp6yftHqjkze\n
+ \nVerified\n21 Dec 2026\, 9:42 PM AEDT
+URL:https://www.ringmagazine.com/events/4cZurllt40fp6yftHqjkze
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR
